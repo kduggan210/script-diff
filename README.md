@@ -15,6 +15,6 @@ Instead of dumping a full screenplay and subtitle file into a long-context LLM, 
 Requires [uv](https://docs.astral.sh/uv/) and Python 3.13–3.14.
 
 ```bash
-git clone https://github.com/kduggan120/script-diff.git
+git clone https://github.com/kduggan210/script-diff.git
 cd script-diff
 uv sync
