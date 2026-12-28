@@ -36,10 +36,10 @@ def check_draft_header(text: str) -> None:
     found_warn = [p for p in warn_patterns if re.search(p, header)]
 
     if found_warn:
-        print(f"[!] Draft warning: header mentions '{found_warn[0].replace(r'\\s+', ' ')}'.")
+        print(f"[!] Draft warning: header mentions '{found_warn[0].replace(r'\s+', ' ')}'.")
         print("    Transcripts or early drafts may skew diff results.")
     elif found_good:
-        print(f"[OK] Draft check: header mentions '{found_good[0].replace(r'\\s+', ' ')}'.")
+        print(f"[OK] Draft check: header mentions '{found_good[0].replace(r'\s+', ' ')}'.")
     else:
         print("[?] Draft check: no draft label found in first 80 lines (verify on IMSDb).")
 
@@ -78,6 +78,20 @@ def fetch_imsdb_script(url: str, output_path: str = "data/script.txt") -> str:
     check_draft_header(text)
     return text
 
+def subtitle_sort_key(item: dict) -> tuple[int, int]:
+    """Prioritize official WEB-DL, then BluRay/WEBRip, then download count."""
+    attrs = item.get("attributes", {})
+    file_name = attrs["files"][0].get("file_name", "").upper()
+    downloads = attrs.get("download_count", 0)
+
+    if re.search(r"WEB[-.]?DL|AMZN|NF|DSNP|ATVP", file_name):
+        tier = 2
+    elif re.search(r"BLURAY|BDRIP|WEB[-.]?RIP", file_name):
+        tier = 1
+    else:
+        tier = 0
+
+    return (tier, downloads)
 
 def fetch_opensubtitles_srt(title: str, output_path: str = "data/movie.srt") -> None:
     api_key = os.getenv("OPENSUBTITLES_API_KEY", "").strip()
@@ -93,7 +107,7 @@ def fetch_opensubtitles_srt(title: str, output_path: str = "data/movie.srt") -> 
     }
 
     print(f"\nSearching OpenSubtitles for: '{title}'...")
-    with httpx.Client(headers=headers, timeout=20.0) as client:
+    with httpx.Client(headers=headers, timeout=20.0, follow_redirects=True) as client:
         search_resp = client.get(
             f"{OS_API_BASE}/subtitles",
             params={
@@ -108,10 +122,9 @@ def fetch_opensubtitles_srt(title: str, output_path: str = "data/movie.srt") -> 
         results = search_resp.json().get("data", [])
 
         # Keep top 5 candidates that have a downloadable file_id
-        candidates = [r for r in results if r.get("attributes", {}).get("files")][:5]
-        if not candidates:
-            print("No matching English subtitles found.")
-            return
+        candidates = [r for r in results if r.get("attributes", {}).get("files")]
+        candidates.sort(key=subtitle_sort_key, reverse=True)
+        candidates = candidates[:5]
 
         print("\nTop subtitle matches:")
         for idx, item in enumerate(candidates, start=1):
