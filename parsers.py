@@ -56,53 +56,87 @@ def parse_srt(path: str | Path, max_gap_sec: float = 1.5) -> list[SubLine]:
     return merged
 
 
-def parse_screenplay_txt(path: str | Path) -> list[ScriptLine]:
-    """
-    Lightweight state-machine parser for standard plain-text screenplays.
-    Detects INT./EXT. sluglines, ALL-CAPS character cues, and dialogue blocks.
-    """
-    lines = Path(path).read_text(encoding="utf-8", errors="replace").splitlines()
-    scene = "OPENING"
-    current_char: str | None = None
-    buffer: list[str] = []
-    results: list[ScriptLine] = []
+def parse_screenplay(path: str) -> list[dict]:
+    """Parse an IMSDb screenplay into a list of ScriptLine objects."""
+    raw_lines = Path(path).read_text(encoding="utf-8", errors="ignore").splitlines()
 
-    slug_re = re.compile(r"^\s*(INT\.|EXT\.|INT\./EXT\.|I/E\.)", re.IGNORECASE)
-    char_re = re.compile(r"^\s{10,}([A-Z][A-Z0-9\s\.\-']+?)(?:\s*\(.*\))?\s*$")
+    # Collapse double-spaced IMSDb files (where nearly every other line is blank)
+    non_empty = [l for l in raw_lines if l.strip()]
+    if len(raw_lines) > 100 and len(non_empty) / len(raw_lines) < 0.55:
+        lines = []
+        i = 0
+        while i < len(raw_lines):
+            lines.append(raw_lines[i])
+            if raw_lines[i].strip() and i + 1 < len(raw_lines) and not raw_lines[i + 1].strip():
+                i += 2
+            else:
+                i += 1
+    else:
+        lines = raw_lines
+
+    indents = sorted({len(l) - len(l.lstrip(" ")) for l in non_empty})
+    action_indent = indents[0] if indents else 0
+
+    scene_re = re.compile(r"^(INT\.|EXT\.|INT/EXT\.|I/E\.|EST\.)")
+    page_num_re = re.compile(r"^\d+\.?$")
+    char_re = re.compile(r"^[A-Z0-9][A-Z0-9\s\.\-']+(\s*\([^)]+\))?$")
+    transition_re = re.compile(r"^(FADE|CUT|DISSOLVE|SMASH|MATCH|TITLE|THE END).*:$")
+
+    utterances: list[ScriptLine] = []
+    current_scene = "OPENING"
+    current_speaker = None
+    buffer = []
 
     def flush():
-        nonlocal buffer, current_char
-        if current_char and buffer:
-            joined = clean_text(" ".join(buffer))
-            if joined:
-                results.append(ScriptLine(len(results), scene, current_char, joined))
+        nonlocal current_speaker, buffer
+        if current_speaker and buffer:
+            text = clean_text(" ".join(buffer))
+            if text:
+                utterances.append(
+                    ScriptLine(
+                        index=len(utterances),
+                        scene=current_scene,
+                        character=current_speaker,
+                        text=text,
+                    )
+                )
+        current_speaker = None
         buffer = []
 
     for line in lines:
         stripped = line.strip()
-
         if not stripped:
             flush()
-            current_char = None
             continue
 
-        if slug_re.match(line):
+        if page_num_re.match(stripped):
+            continue
+
+        indent = len(line) - len(line.lstrip(" "))
+
+        if scene_re.match(stripped):
             flush()
-            current_char = None
-            scene = stripped
+            current_scene = stripped
             continue
 
-        char_match = char_re.match(line)
-        if char_match and len(char_match.group(1)) <= 35:
+        if indent <= action_indent + 2 or transition_re.match(stripped):
             flush()
-            current_char = char_match.group(1).strip()
             continue
 
-        if current_char:
-            # Skip standalone parenthetical lines like "(whispering)"
+        if (
+            not current_speaker
+            and indent >= action_indent + 15
+            and not stripped.startswith("(")
+            and char_re.match(stripped)
+            and len(stripped) <= 40
+        ):
+            current_speaker = re.sub(r"\s*\([^)]+\)", "", stripped).strip()
+            continue
+
+        if current_speaker:
             if stripped.startswith("(") and stripped.endswith(")"):
                 continue
             buffer.append(stripped)
 
     flush()
-    return results
+    return utterances

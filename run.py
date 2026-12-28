@@ -1,11 +1,11 @@
 import time
-from parsers import parse_screenplay_txt, parse_srt
+from parsers import parse_screenplay, parse_srt
 from aligner import build_similarity_matrix, align_sequences
 
 
 def main():
     t0 = time.perf_counter()
-    script_lines = parse_screenplay_txt("data/script.txt")
+    script_lines = parse_screenplay("data/script.txt")
     sub_lines = parse_srt("data/movie.srt")
     print(f"Parsed {len(script_lines)} script lines and {len(sub_lines)} subtitle utterances.")
 
