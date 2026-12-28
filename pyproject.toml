@@ -1,0 +1,23 @@
+[project]
+name = "script-diff"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kduggan210", email = "kduggan210@gmail.com" }
+]
+requires-python = ">=3.13,<3.15"
+dependencies = [
+    "fastembed>=0.10.0",
+    "numpy>=2.6.0",
+    "pydantic>=2.14.4",
+    "rapidfuzz>=4.0.1",
+    "srt>=3.5.3",
+]
+
+[project.scripts]
+script-diff = "script_diff:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
