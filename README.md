@@ -1,4 +1,4 @@
-# script-diff
+# Script Diff
 
 A lightweight applied AI pipeline that aligns a film's shooting script against its final `.srt` subtitle track to generate a structured diff of cut lines, improvisations, and paraphrased dialogue.
 
