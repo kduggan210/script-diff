@@ -52,8 +52,8 @@ def align_sequences(
     script_lines: list[ScriptLine],
     sub_lines: list[SubLine],
     sim_matrix: np.ndarray,
-    gap_penalty: float = -0.35,
-    match_threshold: float = 0.45,
+    gap_penalty: float = 0.0,
+    match_threshold: float = 0.65,
 ) -> list[AlignedPair]:
     """Global sequence alignment using Needleman-Wunsch dynamic programming."""
     m, n = sim_matrix.shape
