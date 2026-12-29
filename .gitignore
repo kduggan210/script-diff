@@ -14,3 +14,7 @@ data/
 .env
 
 output/*.json
+
+output/*.json
+examples/*.json
+!examples/get-out-sample.json

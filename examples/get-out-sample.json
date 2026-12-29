@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "title": "Get Out",
+    "slug": "get-out",
+    "generated_at": "2026-12-29T02:36:01.906195+00:00",
+    "runtime_sec": 7.6
+  },
+  "stats": {
+    "script_lines": 1494,
+    "subtitle_lines": 1669,
+    "matched": 604,
+    "cut": 890,
+    "improvised": 1065,
+    "script_fidelity_pct": 40.4,
+    "screen_fidelity_pct": 36.2
+  },
+  "timeline": [
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 0,
+        "start_sec": 57.825,
+        "end_sec": 68.1,
+        "text": "Man: Well, the thing I've been asking myself is: What kind of sick individual names a street edgewood way and he put it half a mile away from edgewood Lane?"
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 1,
+        "start_sec": 68.102,
+        "end_sec": 69.368,
+        "text": "Huh?"
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 2,
+        "start_sec": 70.938,
+        "end_sec": 72.404,
+        "text": "It's crazy."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 3,
+        "start_sec": 72.406,
+        "end_sec": 74.74,
+        "text": "Got me out here in this..."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 4,
+        "start_sec": 74.742,
+        "end_sec": 79.078,
+        "text": "Creepy, confusing-ass suburb."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 5,
+        "start_sec": 80.614,
+        "end_sec": 83.048,
+        "text": "Gosh, I'm serious, though."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 6,
+        "start_sec": 83.05,
+        "end_sec": 85.084,
+        "text": "Feel like a sore thumb out here."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 7,
+        "start_sec": 86.786,
+        "end_sec": 88.12,
+        "text": "All right, baby."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 8,
+        "start_sec": 88.122,
+        "end_sec": 89.855,
+        "text": "All right, I'll talk to you soon."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 9,
+        "start_sec": 89.857,
+        "end_sec": 91.09,
+        "text": "See you."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 10,
+        "start_sec": 93.861,
+        "end_sec": 96.161,
+        "text": "Okay, so this is rhine ave."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 11,
+        "start_sec": 99.365,
+        "end_sec": 102.101,
+        "text": "It's like a fuckin' hedge maze out here."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 12,
+        "start_sec": 104.771,
+        "end_sec": 107.039,
+        "text": "Okay, let's see, east..."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 13,
+        "start_sec": 107.041,
+        "end_sec": 109.608,
+        "text": "Keep going straight, and then..."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 14,
+        "start_sec": 109.61,
+        "end_sec": 113.612,
+        "text": "I think he said left on, uh, what was that, peacock?"
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 15,
+        "start_sec": 113.614,
+        "end_sec": 116.982,
+        "text": "Go straight, then left..."
+      }
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 0,
+        "scene": "EXT. THE SHAW'S HOUSE - FRONT LAWN - NIGHT",
+        "character": "JOSHUA",
+        "text": "Which one are we going to?"
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 1,
+        "scene": "EXT. THE SHAW'S HOUSE - FRONT LAWN - NIGHT",
+        "character": "RICHARD",
+        "text": "The one in Orlando."
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 2,
+        "scene": "EXT. THE SHAW'S HOUSE - FRONT LAWN - NIGHT",
+        "character": "NANCY",
+        "text": "Disney World."
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 3,
+        "scene": "EXT. THE SHAW'S HOUSE - FRONT LAWN - NIGHT",
+        "character": "JOSHUA",
+        "text": "Tony said that Mickey is not really Mickey; it's someone else in there."
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 4,
+        "scene": "EXT. THE SHAW'S HOUSE - FRONT LAWN - NIGHT",
+        "character": "RICHARD",
+        "text": "Mickey's Mickey."
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 5,
+        "scene": "EXT. SUBURBAN STREET - NIGHT",
+        "character": "ANDRE",
+        "text": "Damn."
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 6,
+        "scene": "INT. THE SHAW'S HOUSE - DINING ROOM - CONTINUOUS",
+        "character": "JOSHUA",
+        "text": "Also, Tony said he saw a chef Mickey and a normal Mickey."
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 7,
+        "scene": "INT. THE SHAW'S HOUSE - DINING ROOM - CONTINUOUS",
+        "character": "NANCY",
+        "text": "He must have changed his clothes for work."
+      },
+      "screen": null
+    },
+    {
+      "status": "CUT",
+      "score": 0.0,
+      "script": {
+        "index": 8,
+        "scene": "INT. SPORTS CAR - CONTINUOUS",
+        "character": "TUTORIAL",
+        "text": "Pardon me."
+      },
+      "screen": null
+    }
+  ]
+}
