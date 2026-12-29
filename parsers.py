@@ -28,9 +28,25 @@ def clean_text(text: str) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
+ABBREV_RE = re.compile(r"\b(Mr|Mrs|Ms|Dr|St|Jr|Sr|Prof|vs|etc)\.$", re.IGNORECASE)
+
+def split_sentences(text: str) -> list[str]:
+    """Split text into sentences while preserving abbreviations like 'Mr.' or 'Dr.'."""
+    # Split on sentence-ending punctuation followed by whitespace
+    parts = re.split(r"(?<=[.!?])\s+", text.strip())
+    merged: list[str] = []
+    for part in parts:
+        part = part.strip()
+        if not part:
+            continue
+        if merged and ABBREV_RE.search(merged[-1]):
+            merged[-1] = f"{merged[-1]} {part}"
+        else:
+            merged.append(part)
+    return merged
 
 def parse_srt(path: str | Path, max_gap_sec: float = 1.5) -> list[SubLine]:
-    """Parse an .srt file and merge split sentences into single utterances."""
+    """Parse an .srt file, merge split sentences across cues, and normalize to sentence level."""
     raw = Path(path).read_text(encoding="utf-8-sig", errors="replace")
     subs = list(srt.parse(raw))
 
@@ -43,18 +59,37 @@ def parse_srt(path: str | Path, max_gap_sec: float = 1.5) -> list[SubLine]:
         start = sub.start.total_seconds()
         end = sub.end.total_seconds()
 
-        if (
-            merged
-            and (start - merged[-1].end_sec) <= max_gap_sec
-            and not merged[-1].text.endswith((".", "?", "!", '"'))
-        ):
-            merged[-1].end_sec = end
-            merged[-1].text = f"{merged[-1].text} {text}"
-        else:
-            merged.append(SubLine(len(merged), start, end, text))
+        # Split dual-speaker lines like "– Arms out. – Wait, really?"
+        has_speaker_dash = bool(re.match(r"^[-–—]\s+", text))
+        raw_turns = [t.strip() for t in re.split(r"(?:^|\s+)[-–—]\s+", text) if t.strip()]
 
-    return merged
+        for i, turn in enumerate(raw_turns):
+            if (
+                i == 0
+                and not has_speaker_dash
+                and merged
+                and (start - merged[-1].end_sec) <= max_gap_sec
+                and not merged[-1].text.endswith((".", "?", "!", '"'))
+            ):
+                merged[-1].end_sec = end
+                merged[-1].text = f"{merged[-1].text} {turn}"
+            else:
+                merged.append(SubLine(len(merged), start, end, turn))
 
+    # Split multi-sentence blocks into individual sentences
+    sentences: list[SubLine] = []
+    for item in merged:
+        for sentence in split_sentences(item.text):
+            sentences.append(
+                SubLine(
+                    index=len(sentences),
+                    start_sec=item.start_sec,
+                    end_sec=item.end_sec,
+                    text=sentence,
+                )
+            )
+
+    return sentences
 
 def parse_screenplay(path: str) -> list[dict]:
     """Parse an IMSDb screenplay into a list of ScriptLine objects."""
@@ -91,13 +126,13 @@ def parse_screenplay(path: str) -> list[dict]:
         nonlocal current_speaker, buffer
         if current_speaker and buffer:
             text = clean_text(" ".join(buffer))
-            if text:
+            for sentence in split_sentences(text):
                 utterances.append(
                     ScriptLine(
                         index=len(utterances),
                         scene=current_scene,
                         character=current_speaker,
-                        text=text,
+                        text=sentence,
                     )
                 )
         current_speaker = None
