@@ -12,3 +12,5 @@ wheels/
 # Local data & secrets
 data/
 .env
+
+output/*.json
