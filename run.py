@@ -41,7 +41,7 @@ def main() -> None:
 
     print(
         f"Done in {runtime_sec:.2f}s | "
-        f"Matched: {len(matches)} ({script_fidelity}%) | "
+        f"Matched: {len(matches)} (script: {script_fidelity}%, screen: {screen_fidelity}%) | "
         f"Cut: {len(cuts)} | Improvised: {len(improvs)}"
     )
 
