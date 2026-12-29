@@ -154,17 +154,18 @@ def parse_screenplay(path: str) -> list[dict]:
             current_scene = stripped
             continue
 
-        if indent <= action_indent + 2 or transition_re.match(stripped):
+        if transition_re.match(stripped):
             flush()
             continue
 
+        # Character cue: indented well past base margin, ALL CAPS, not a parenthetical
         if (
-            not current_speaker
-            and indent >= action_indent + 15
+            indent >= action_indent + 12
             and not stripped.startswith("(")
             and char_re.match(stripped)
             and len(stripped) <= 40
         ):
+            flush()
             current_speaker = re.sub(r"\s*\([^)]+\)", "", stripped).strip()
             continue
 

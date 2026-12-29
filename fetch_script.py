@@ -2,6 +2,7 @@ import html
 import os
 import re
 import sys
+import argparse
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -93,7 +94,11 @@ def subtitle_sort_key(item: dict) -> tuple[int, int]:
 
     return (tier, downloads)
 
-def fetch_opensubtitles_srt(title: str, output_path: str = "data/movie.srt") -> None:
+def fetch_opensubtitles_srt(
+    title: str,
+    year: int | None = None,
+    output_path: str = "data/movie.srt",
+) -> None:
     api_key = os.getenv("OPENSUBTITLES_API_KEY", "").strip()
     if not api_key:
         print("\n[!] OPENSUBTITLES_API_KEY not found in .env — skipping subtitle fetch.")
@@ -106,23 +111,27 @@ def fetch_opensubtitles_srt(title: str, output_path: str = "data/movie.srt") -> 
         "Content-Type": "application/json",
     }
 
-    print(f"\nSearching OpenSubtitles for: '{title}'...")
+    params = {
+        "query": title,
+        "languages": "en",
+        "hearing_impaired": "exclude",
+        "order_by": "download_count",
+        "order_direction": "desc",
+    }
+    if year:
+        params["year"] = year
+
+    print(f"\nSearching OpenSubtitles for: '{title}'" + (f" ({year})" if year else "") + "...")
     with httpx.Client(headers=headers, timeout=20.0, follow_redirects=True) as client:
-        search_resp = client.get(
-            f"{OS_API_BASE}/subtitles",
-            params={
-                "query": title,
-                "languages": "en",
-                "hearing_impaired": "exclude",
-                "order_by": "download_count",
-                "order_direction": "desc",
-            },
-        )
+        search_resp = client.get(f"{OS_API_BASE}/subtitles", params=params)
         search_resp.raise_for_status()
         results = search_resp.json().get("data", [])
 
-        # Keep top 5 candidates that have a downloadable file_id
         candidates = [r for r in results if r.get("attributes", {}).get("files")]
+        if not candidates:
+            print("[!] No subtitle matches found.")
+            return
+
         candidates.sort(key=subtitle_sort_key, reverse=True)
         candidates = candidates[:5]
 
@@ -131,10 +140,10 @@ def fetch_opensubtitles_srt(title: str, output_path: str = "data/movie.srt") -> 
             attrs = item["attributes"]
             feat = attrs.get("feature_details", {})
             movie_name = feat.get("movie_name") or feat.get("title") or "Unknown"
-            year = feat.get("year") or "????"
+            feat_year = feat.get("year") or "????"
             downloads = attrs.get("download_count", 0)
             file_name = attrs["files"][0].get("file_name", "")
-            print(f"  [{idx}] {movie_name} ({year}) — {downloads:,} downloads | {file_name}")
+            print(f"  [{idx}] {movie_name} ({feat_year}) — {downloads:,} downloads | {file_name}")
 
         choice = input("\nSelect subtitle [1-5] (Enter for 1, 'q' to skip): ").strip().lower()
         if choice == "q":
@@ -160,14 +169,19 @@ def fetch_opensubtitles_srt(title: str, output_path: str = "data/movie.srt") -> 
 
 
 def main() -> None:
-    url = sys.argv[1] if len(sys.argv) > 1 else input("Paste IMSDb script URL: ").strip()
+    parser = argparse.ArgumentParser(description="Fetch IMSDb script and OpenSubtitles SRT.")
+    parser.add_argument("url", nargs="?", help="IMSDb script URL")
+    parser.add_argument("--year", type=int, default=None, help="Release year to filter OpenSubtitles")
+    args = parser.parse_args()
+
+    url = args.url or input("Paste IMSDb script URL: ").strip()
     if not url:
         print("No URL provided.")
         return
 
     fetch_imsdb_script(url)
     title = guess_title_from_url(url)
-    fetch_opensubtitles_srt(title)
+    fetch_opensubtitles_srt(title, year=args.year)
 
 
 if __name__ == "__main__":
