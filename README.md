@@ -1,22 +1,35 @@
-# script-diff
+# Script Diff
 
-A Python CLI pipeline that aligns film screenplays (IMSDb) against subtitle tracks (OpenSubtitles `.srt`) using semantic embeddings and Needleman-Wunsch sequence alignment. It classifies dialogue into **verbatim/paraphrased matches** (`MATCH`), **cut lines** (`CUT`), and **improvised/on-screen additions** (`IMPROVISED`), exporting a structured JSON timeline for downstream inspection or UI work.
+A Python CLI pipeline and static web inspector that aligns film screenplays (IMSDb) against subtitle tracks (OpenSubtitles `.srt`) using semantic embeddings and Needleman-Wunsch sequence alignment. It classifies dialogue into **kept/paraphrased matches** (`MATCH`), **cut lines** (`CUT`), and **on-screen additions/improv** (`IMPROVISED`), generating both structured JSON timelines and an interactive HTML diff viewer.
+
+## Preview
+
+### Script Catalog (`index.html`)
+![Script Diff Catalog](assets/catalog.png)
+
+### Interactive Diff Inspector (`output/<slug>.html`)
+![No Country for Old Men Diff Inspector](assets/inspector.png)
 
 ## Architecture & Modules
 
-* **Fetcher (`fetch_script.py`)**: Scrapes IMSDb `<pre>` screenplay blocks, checks headers for draft/transcript warnings, and queries OpenSubtitles with optional `--year` filtering and release-tier sorting (`WEB-DL` / streaming > `BluRay` / `WEBRip` > downloads).
-* **Parsers (`parsers.py`)**: Adaptive screenplay parser supporting varied IMSDb indentation layouts (including shared action/dialogue margins with indented character cues) plus `.srt` timestamp/utterance parsing.
-* **Aligner (`aligner.py`)**: Computes cosine similarity matrices (`bge-small-en-v1.5` embeddings + `numpy`) and runs chronological Needleman-Wunsch dynamic programming (`gap_penalty=0.0`, `match_threshold=0.65`).
-* **Runner & Exporter (`run.py`)**: Orchestrates parsing, alignment, console reporting (including both script and screen fidelity percentages), and JSON export to `output/<slug>.json`.
+- **One-Command Runner (`add_movie.py`)**: Orchestrates the full pipeline—fetching, alignment, TMDB release-year fallback, HTML inspector generation, and homepage index rebuilding—in a single command.
+- **Fetcher (`fetch_script.py`)**: Scrapes IMSDb `<pre>` screenplay blocks, checks headers for draft/transcript warnings, and queries OpenSubtitles with optional `--year` filtering and release-tier sorting (`WEB-DL` / streaming > `BluRay` / `WEBRip` > downloads).
+- **Parsers (`parsers.py`)**: Adaptive screenplay parser that handles double-spaced IMSDb files, guards against flush-left action lines and centered shot headers bleeding into dialogue, and filters stray punctuation, alongside `.srt` sentence-level utterance parsing.
+- **Aligner (`aligner.py`)**: Computes cosine similarity matrices (`bge-small-en-v1.5` embeddings + `numpy`) and runs chronological Needleman-Wunsch dynamic programming (`gap_penalty=0.0`, `match_threshold=0.65`).
+- **Runner & Exporter (`run.py`)**: Runs parsing and alignment, logs console fidelity metrics, and exports `output/<slug>.json`.
+- **Web Inspector & Index (`build_inspector.py`, `build_index.py`)**: Builds standalone interactive HTML diff pages (`output/<slug>.html`) with KPI hover tooltips, status/paraphrase filters, and change navigation, plus a searchable `index.html` catalog with TMDB posters and fidelity bars.
 
 ## Prerequisites & Setup
 
-* Python with [`uv`](https://docs.astral.sh/uv/)
-* OpenSubtitles API key in a local `.env` file (kept out of Git):
+- Python with [`uv`](https://docs.astral.sh/uv/)
+- API keys in a local `.env` file (kept out of Git):
 
 ```env
-OPENSUBTITLES_API_KEY=your_api_key_here
+OPENSUBTITLES_API_KEY=your_opensubtitles_key_here
+TMDB_API_KEY=your_tmdb_key_here
 ```
+
+*(Note: `TMDB_API_KEY` is optional and used for automatic release-year fallback and poster art on `index.html`.)*
 
 Install dependencies with `uv`:
 
@@ -26,51 +39,58 @@ uv sync
 
 ## Usage
 
-### 1. Fetch Script & Subtitles
+### 1. Add a Movie (Recommended)
 
-Pass the IMSDb "Read Script" URL and `--year` when disambiguating remakes or title collisions:
-
-```powershell
-uv run fetch_script.py "[https://imsdb.com/scripts/Social-Network,-The.html](https://imsdb.com/scripts/Social-Network,-The.html)" --year 2010
-```
-
-Select a matching subtitle release from the interactive prompt (saves to `data/movie.srt` and `data/script.txt`).
-
-### 2. Align & Export JSON Diff
+Pass an IMSDb "Read Script" URL to fetch, align, build the HTML inspector, and update `index.html` in one step:
 
 ```powershell
-uv run run.py --title "The Social Network"
+uv run python add_movie.py "[https://imsdb.com/scripts/No-Country-for-Old-Men.html](https://imsdb.com/scripts/No-Country-for-Old-Men.html)"
 ```
 
-CLI options for `run.py`:
+CLI options for `add_movie.py`:
 
 | Flag | Default | Description |
 | :--- | :--- | :--- |
-| `--title` | `Untitled` | Movie title used for metadata and output slug |
-| `--script` | `data/script.txt` | Input screenplay text file |
-| `--srt` | `data/movie.srt` | Input subtitle SRT file |
-| `--out-dir` | `output` | Output directory for exported JSON diffs |
+| `--title` | URL slug | Override movie title for metadata and output filenames |
+| `--year` | TMDB lookup | Release year for subtitle disambiguation and metadata |
+| `--out-dir` | `output` | Output directory for JSON and HTML diffs |
+| `--skip-index` | `False` | Skip rebuilding `index.html` (useful during batch runs) |
 
-### 3. Inspect Output
+### 2. Batch-Add Multiple Movies
 
-Spot-check summary stats and sample timeline entries:
+Loop through a list of IMSDb URLs with `--skip-index` and rebuild the homepage once at the end:
 
 ```powershell
-uv run python -c "import json; d=json.load(open('output/get-out.json', encoding='utf-8')); print(d['metadata'], d['stats']); print(len(d['timeline']))"
+@(
+  "[https://imsdb.com/scripts/A-Real-Pain.html](https://imsdb.com/scripts/A-Real-Pain.html)",
+  "[https://imsdb.com/scripts/Adaptation.html](https://imsdb.com/scripts/Adaptation.html)",
+  "[https://imsdb.com/scripts/No-Country-for-Old-Men.html](https://imsdb.com/scripts/No-Country-for-Old-Men.html)"
+) | ForEach-Object { uv run python add_movie.py $_ --skip-index }; uv run python build_index.py
 ```
 
-## Validation & Fidelity Benchmarks
+### 3. Run Individual Steps Manually
 
-Fidelity reflects both alignment accuracy and script-to-cut divergence (draft revisions, reordered beats, or asymmetric utterance counts):
+If you already have local `data/script.txt` and `data/movie.srt` files:
 
-| Movie | Script Lines | Sub Lines | Matched | Script Fidelity | Runtime |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| *The Social Network* (2010) | 2,045 | 2,620 | 1,488 | 72.8% | 11.90s |
-| *A Real Pain* (2024) | 1,436 | 2,436 | 1,039 | 72.4% | 11.23s |
-| *Get Out* (2017) | 1,494 | 1,669 | 604 | 40.4% | 6.50s–7.60s |
-| *Whiplash* (2014) | 1,354 | 918 | 539 | 39.8% | 5.26s |
+```powershell
+uv run python run.py --title "The Social Network"
+uv run python build_inspector.py output/the-social-network.json
+uv run python build_index.py
+```
 
-Lower scores on *Get Out* and *Whiplash* align with real draft/edit differences rather than parser failure—for example, the *Get Out* run surfaces early-draft scenes and dialogue absent from the theatrical cut.
+## Current Catalog & Fidelity Benchmarks
+
+Fidelity reflects both alignment accuracy and genuine script-to-cut divergence (early drafts, on-set improv, or reordered scenes):
+
+| Movie | Year | Kept from Draft | Notes |
+| :--- | :---: | :---: | :--- |
+| *No Country for Old Men* | 2007 | 86% | Tight Coen Brothers shooting script (88.9% written in advance) |
+| *Star Wars: A New Hope* | 1977 | 84% | Mostly faithful to the draft |
+| *The Social Network* | 2010 | 78% | Dense dialogue, closely follows Sorkin's draft |
+| *A Real Pain* | 2024 | 72% | Stays close to the page with extra on-screen banter |
+| *Anora* | 2024 | 50% | Heavy improvisation and ad-libbed beats |
+| *Get Out* | 2017 | 40% | Early-draft scenes and dialogue absent from theatrical cut |
+| *Adaptation* | 2002 | 29% | Significant draft-to-screen divergence |
 
 ## Running Tests
 
@@ -82,50 +102,43 @@ uv run pytest -q
 
 ## JSON Output Schema
 
-`run.py` writes `output/<slug>.json` with three top-level keys:
+`run.py` writes `output/<slug>.json` with three top-level keys (`metadata`, `stats`, and `timeline`):
 
 ```json
 {
   "metadata": {
-    "title": "Get Out",
-    "slug": "get-out",
-    "generated_at": "2026-12-29T02:36:01.906195+00:00",
-    "runtime_sec": 7.6
+    "title": "No Country for Old Men",
+    "slug": "no-country-for-old-men",
+    "year": 2007,
+    "generated_at": "2026-12-30T00:00:00+00:00",
+    "runtime_sec": 8.4
   },
   "stats": {
-    "script_lines": 1494,
-    "subtitle_lines": 1669,
-    "matched": 604,
-    "cut": 890,
-    "improvised": 1065,
-    "script_fidelity_pct": 40.4,
-    "screen_fidelity_pct": 36.2
+    "script_lines": 1267,
+    "subtitle_lines": 1221,
+    "matched": 1086,
+    "cut": 181,
+    "improvised": 135,
+    "script_fidelity_pct": 85.7,
+    "screen_fidelity_pct": 88.9
   },
   "timeline": [
     {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
+      "status": "MATCH",
+      "score": 0.9026,
+      "script": {
+        "index": 0,
+        "scene": "EXT. MOUNTAINS - NIGHT",
+        "character": "VOICE OVER",
+        "text": "I was sheriff of this county when I was twenty-five."
+      },
       "screen": {
         "index": 0,
-        "start_sec": 57.825,
-        "end_sec": 68.1,
-        "text": "..."
+        "start_sec": 37.788,
+        "end_sec": 41.834,
+        "text": "I was sheriff of this county when I was 25 years old."
       }
     }
   ]
 }
 ```
-
-## Repository Hygiene
-
-Keep generated artifacts and secrets out of version control:
-
-* Ignored by `.gitignore`: `.env`, `data/`, `output/*.json`, and untracked `examples/*.json`.
-* Included showcase: `examples/get-out-sample.json` (trimmed sample for browsing the schema on GitHub).
-
-## Limitations & Future Work
-
-* **Chronological alignment only**: Needleman-Wunsch does not map reordered or non-linear flashbacks across distant timestamps.
-* **Draft provenance**: IMSDb drafts do not always match the shooting script or final cut.
-* **Next milestones**: Batch runner across multiple titles and a lightweight CLI/HTML scene inspector over exported JSON timelines.
