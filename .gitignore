@@ -13,8 +13,5 @@ wheels/
 # Local data & secrets
 data/
 .env
-
-output/*.html
-output/*.json
 examples/*.json
 !examples/get-out-sample.json

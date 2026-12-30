@@ -7,6 +7,11 @@ import urllib.request
 from pathlib import Path
 
 
+def normalize_title(title: str) -> str:
+    m = re.match(r"^(.*),\s*(The|A|An)$", title.strip(), flags=re.IGNORECASE)
+    return f"{m.group(2)} {m.group(1).strip()}" if m else title.strip()
+
+
 def load_cache(cache_path: Path) -> dict[str, str]:
     if cache_path.exists():
         return json.loads(cache_path.read_text(encoding="utf-8"))
@@ -60,7 +65,11 @@ def build_manifest(
     cache_path: Path,
     posters_json: Path | None,
 ) -> list[dict]:
-    overrides = json.loads(posters_json.read_text(encoding="utf-8")) if posters_json and posters_json.exists() else {}
+    overrides = (
+        json.loads(posters_json.read_text(encoding="utf-8"))
+        if posters_json and posters_json.exists()
+        else {}
+    )
     cache = load_cache(cache_path)
     films: list[dict] = []
 
@@ -69,8 +78,9 @@ def build_manifest(
         meta = raw.get("metadata", {})
         stats = raw.get("stats", {})
 
-        title = meta.get("title") or path.stem.replace("-", " ").title()
-        slug = meta.get("slug") or path.stem
+        raw_title = meta.get("title") or path.stem.replace("-", " ").title()
+        title = normalize_title(str(raw_title))
+        slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-") or path.stem
         year = infer_year(meta)
         cache_key = f"{slug}:{year or ''}"
 
