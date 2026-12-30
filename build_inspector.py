@@ -65,10 +65,45 @@ def build_html(data: dict) -> str:
       margin-bottom: 18px;
     }}
     .kpi {{
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 12px 14px;
+    }}
+    .kpi[data-tip] {{ cursor: help; }}
+    .kpi[data-tip] .kpi-label {{
+      text-decoration: underline dotted var(--border);
+      text-underline-offset: 3px;
+    }}
+    .kpi[data-tip]::after {{
+      content: attr(data-tip);
+      position: absolute;
+      left: 12px;
+      top: calc(100% + 6px);
+      width: 220px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: #0b0d12;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12px;
+      line-height: 1.4;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-2px);
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      z-index: 20;
+    }}
+    .kpi:last-child[data-tip]::after {{
+      left: auto;
+      right: 12px;
+    }}
+    .kpi[data-tip]:hover::after,
+    .kpi[data-tip]:focus-visible::after {{
+      opacity: 1;
+      transform: translateY(0);
     }}
     .kpi-label {{ font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }}
     .kpi-value {{ font-size: 20px; font-weight: 700; margin-top: 2px; }}
@@ -112,11 +147,26 @@ def build_html(data: dict) -> str:
     <h1>{title}{year_label}</h1>
 
     <section class="kpis">
-      <div class="kpi"><div class="kpi-label">Kept from draft</div><div class="kpi-value">{stats.get("script_fidelity_pct", "?")}%</div></div>
-      <div class="kpi"><div class="kpi-label">Written in advance</div><div class="kpi-value">{stats.get("screen_fidelity_pct", "?")}%</div></div>
-      <div class="kpi"><div class="kpi-label">Kept lines</div><div class="kpi-value" style="color:#7ce0b3">{matched}</div></div>
-      <div class="kpi"><div class="kpi-label">Cut lines</div><div class="kpi-value" style="color:#ff9aa2">{cut}</div></div>
-      <div class="kpi"><div class="kpi-label">Added on screen</div><div class="kpi-value" style="color:#ffd166">{improv}</div></div>
+      <div class="kpi" tabindex="0" data-tip="Percentage of screenplay lines that made it into the final film (Kept / (Kept + Cut)).">
+        <div class="kpi-label">Kept from draft</div>
+        <div class="kpi-value">{stats.get("script_fidelity_pct", "?")}%</div>
+      </div>
+      <div class="kpi" tabindex="0" data-tip="Percentage of final on-screen lines that were already in the draft. Can be lower on films with heavy improv or split subtitle cues.">
+        <div class="kpi-label">Written in advance</div>
+        <div class="kpi-value">{stats.get("screen_fidelity_pct", "?")}%</div>
+      </div>
+      <div class="kpi" tabindex="0" data-tip="Dialogue lines matched between the draft and final subtitles, including close paraphrases.">
+        <div class="kpi-label">Kept lines</div>
+        <div class="kpi-value" style="color:#7ce0b3">{matched}</div>
+      </div>
+      <div class="kpi" tabindex="0" data-tip="Lines present in the screenplay draft that didn't appear in the final cut.">
+        <div class="kpi-label">Cut lines</div>
+        <div class="kpi-value" style="color:#ff9aa2">{cut}</div>
+      </div>
+      <div class="kpi" tabindex="0" data-tip="On-screen subtitle lines not found in the draft—includes improv, rewrites, and extra subtitle cues.">
+        <div class="kpi-label">Added on screen</div>
+        <div class="kpi-value" style="color:#ffd166">{improv}</div>
+      </div>
     </section>
 
     <div class="bar">
