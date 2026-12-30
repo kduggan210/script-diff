@@ -72,6 +72,14 @@ Fidelity reflects both alignment accuracy and script-to-cut divergence (draft re
 
 Lower scores on *Get Out* and *Whiplash* align with real draft/edit differences rather than parser failure—for example, the *Get Out* run surfaces early-draft scenes and dialogue absent from the theatrical cut.
 
+## Running Tests
+
+Run the smoke test suite (parser fixtures, alignment invariants, and JSON export) with `uv`:
+
+```powershell
+uv run pytest -q
+```
+
 ## JSON Output Schema
 
 `run.py` writes `output/<slug>.json` with three top-level keys:
