@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>script-diff — Draft vs. Final Cut</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #151922;
+      --border: #252c3a;
+      --text: #eef1f7;
+      --muted: #98a2b6;
+      --kept: #7ce0b3;
+      --changed: #ffd166;
+      --cut: #ff9aa2;
+      --accent: #7aa2f7;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 24px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+    .lede { margin: 6px 0 0; color: var(--muted); font-size: 15px; max-width: 60ch; }
+
+    button {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--accent); }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 28px 0 14px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    h2 { margin: 0; font-size: 16px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+
+    /* Poster spotlight */
+    .spotlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .poster-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .poster-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+
+    .poster-art {
+      aspect-ratio: 2 / 3;
+      background: linear-gradient(160deg, #1d2433, #11151d);
+      display: flex;
+      align-items: flex-end;
+      padding: 14px;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+    }
+    .poster-art::after {
+      content: "";
+      position: inset;
+      inset: 0;
+      background: linear-gradient(to top, rgba(15, 17, 21, 0.92), rgba(15, 17, 21, 0.1) 55%, transparent);
+    }
+    .poster-fallback { position: relative; z-index: 1; font-weight: 700; font-size: 18px; line-height: 1.2; }
+    .poster-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; }
+    .headline { font-weight: 600; font-size: 15px; }
+    .verdict { color: var(--muted); font-size: 13px; }
+
+    /* Compact corpus list */
+    input[type="search"] {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 14px;
+      min-width: 220px;
+    }
+    .list { display: flex; flex-direction: column; gap: 8px; }
+    .item {
+      display: grid;
+      grid-template-columns: 44px 1fr auto;
+      gap: 14px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .item:hover { border-color: var(--accent); }
+    .thumb {
+      width: 44px;
+      height: 64px;
+      border-radius: 6px;
+      background: #1d2433;
+      background-size: cover;
+      background-position: center;
+      flex-shrink: 0;
+    }
+    .item-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .item-title { font-weight: 600; }
+    .item-meta { color: var(--muted); font-size: 13px; }
+    .meter {
+      margin-top: 7px;
+      height: 7px;
+      border-radius: 99px;
+      overflow: hidden;
+      display: flex;
+      background: #0c0e13;
+      max-width: 340px;
+    }
+    .pill {
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+      text-align: right;
+    }
+    .pill strong { color: var(--text); font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <h1>How much of the script made the cut?</h1>
+        <p class="lede">Comparing screenplay drafts against final subtitles to spot tight adaptations, cut scenes, and on-set rewrites.</p>
+      </div>
+      <button id="shuffle" type="button">Shuffle spotlight</button>
+    </header>
+
+    <section class="section-head">
+      <h2>Random Picks</h2>
+    </section>
+    <section class="spotlight" id="spotlight"></section>
+
+    <section class="section-head">
+      <h2>All Scripts</h2>
+      <input id="q" type="search" placeholder="Filter by title or year..." />
+    </section>
+    <section class="list" id="list"></section>
+  </div>
+
+  <script>
+    // Populate from build_index.py (poster is optional; falls back to styled card)
+    const FILMS = [
+  {
+    "title": "Get Out",
+    "year": null,
+    "slug": "get-out",
+    "poster": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+    "kept_pct": 40.4,
+    "scripted_pct": 36.2,
+    "verdict": "Heavy draft divergence and ad-libbed beats"
+  }
+];
+
+    const spotlightEl = document.getElementById("spotlight");
+    const listEl = document.getElementById("list");
+    const qEl = document.getElementById("q");
+
+    function pickRandom(arr, count) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy.slice(0, Math.min(count, copy.length));
+    }
+
+    function renderSpotlight(picks) {
+      spotlightEl.innerHTML = picks.map((f) => {
+        const bg = f.poster ? `style="background-image:url('${f.poster}')"` : "";
+        return `
+          <a class="poster-card" href="${f.slug}.html">
+            <div class="poster-art" ${bg}>
+              ${f.poster ? "" : `<div class="poster-fallback">${f.title}</div>`}
+            </div>
+            <div class="poster-body">
+              <div class="headline">${f.title} (${f.year})</div>
+              <div class="verdict">${Math.round(f.kept_pct)}% kept · ${f.verdict}</div>
+            </div>
+          </a>
+        `;
+      }).join("");
+    }
+
+    function renderList() {
+      const q = qEl.value.trim().toLowerCase();
+      const rows = FILMS.filter((f) => !q || `${f.title} ${f.year}`.toLowerCase().includes(q));
+      listEl.innerHTML = rows.map((f) => {
+        const bg = f.poster ? `style="background-image:url('${f.poster}')"` : "";
+        const kept = Math.max(0, Math.min(100, f.kept_pct));
+        const rest = Math.max(0, 100 - kept);
+        return `
+          <a class="item" href="${f.slug}.html">
+            <div class="thumb" ${bg}></div>
+            <div>
+              <div class="item-top">
+                <span class="item-title">${f.title}</span>
+                <span class="item-meta">${f.year} · ${f.verdict}</span>
+              </div>
+              <div class="meter" title="${kept.toFixed(1)}% of script lines kept">
+                <div style="width:${kept}%;background:var(--kept)"></div>
+                <div style="width:${rest}%;background:var(--changed)"></div>
+              </div>
+            </div>
+            <div class="pill"><strong>${kept.toFixed(0)}%</strong><br/>kept</div>
+          </a>
+        `;
+      }).join("");
+    }
+
+    let currentPicks = pickRandom(FILMS, 4);
+    renderSpotlight(currentPicks);
+    renderList();
+
+    document.getElementById("shuffle").addEventListener("click", () => {
+      currentPicks = pickRandom(FILMS, 4);
+      renderSpotlight(currentPicks);
+    });
+    qEl.addEventListener("input", renderList);
+  </script>
+</body>
+</html>
