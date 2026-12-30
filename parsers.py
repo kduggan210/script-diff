@@ -96,7 +96,7 @@ def parse_srt(path: str | Path, max_gap_sec: float = 1.5) -> list[SubLine]:
 
 def parse_screenplay(path: str | Path) -> list[ScriptLine]:
     """Parse an IMSDb screenplay into a list of ScriptLine objects."""
-    raw_lines = Path(path).read_text(encoding="utf-8", errors="ignore").splitlines()
+    raw_lines = Path(path).read_text(encoding="utf-8", errors="ignore").expandtabs(8).splitlines()
 
     # Collapse double-spaced IMSDb files (where nearly every other line is blank)
     non_empty = [l for l in raw_lines if l.strip()]
