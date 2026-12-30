@@ -28,22 +28,24 @@ def clean_text(text: str) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
+
 ABBREV_RE = re.compile(r"\b(Mr|Mrs|Ms|Dr|St|Jr|Sr|Prof|vs|etc)\.$", re.IGNORECASE)
+
 
 def split_sentences(text: str) -> list[str]:
     """Split text into sentences while preserving abbreviations like 'Mr.' or 'Dr.'."""
-    # Split on sentence-ending punctuation followed by whitespace
     parts = re.split(r"(?<=[.!?])\s+", text.strip())
     merged: list[str] = []
     for part in parts:
         part = part.strip()
-        if not part:
+        if not part or not re.search(r"[A-Za-z0-9]", part):
             continue
         if merged and ABBREV_RE.search(merged[-1]):
             merged[-1] = f"{merged[-1]} {part}"
         else:
             merged.append(part)
     return merged
+
 
 def parse_srt(path: str | Path, max_gap_sec: float = 1.5) -> list[SubLine]:
     """Parse an .srt file, merge split sentences across cues, and normalize to sentence level."""
@@ -91,7 +93,8 @@ def parse_srt(path: str | Path, max_gap_sec: float = 1.5) -> list[SubLine]:
 
     return sentences
 
-def parse_screenplay(path: str) -> list[dict]:
+
+def parse_screenplay(path: str | Path) -> list[ScriptLine]:
     """Parse an IMSDb screenplay into a list of ScriptLine objects."""
     raw_lines = Path(path).read_text(encoding="utf-8", errors="ignore").splitlines()
 
@@ -120,10 +123,11 @@ def parse_screenplay(path: str) -> list[dict]:
     utterances: list[ScriptLine] = []
     current_scene = "OPENING"
     current_speaker = None
-    buffer = []
+    speaker_dialogue_indent: int | None = None
+    buffer: list[str] = []
 
     def flush():
-        nonlocal current_speaker, buffer
+        nonlocal current_speaker, speaker_dialogue_indent, buffer
         if current_speaker and buffer:
             text = clean_text(" ".join(buffer))
             for sentence in split_sentences(text):
@@ -136,6 +140,7 @@ def parse_screenplay(path: str) -> list[dict]:
                     )
                 )
         current_speaker = None
+        speaker_dialogue_indent = None
         buffer = []
 
     for line in lines:
@@ -172,6 +177,23 @@ def parse_screenplay(path: str) -> list[dict]:
         if current_speaker:
             if stripped.startswith("(") and stripped.endswith(")"):
                 continue
+
+            # Guard 1: Indented dialogue dropped back to flush-left action margin
+            if (
+                speaker_dialogue_indent is not None
+                and speaker_dialogue_indent > action_indent
+                and indent <= action_indent
+            ):
+                flush()
+                continue
+
+            # Guard 2: Wide flush-left line (action paragraph under a centered shot header)
+            if indent <= action_indent and len(stripped) >= 52:
+                flush()
+                continue
+
+            if speaker_dialogue_indent is None:
+                speaker_dialogue_indent = indent
             buffer.append(stripped)
 
     flush()

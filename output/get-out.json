@@ -2,16 +2,16 @@
   "metadata": {
     "title": "Get Out",
     "slug": "get-out",
-    "generated_at": "2026-12-29T02:36:01.906195+00:00",
-    "runtime_sec": 7.6,
+    "generated_at": "2026-12-30T05:36:21.185880+00:00",
+    "runtime_sec": 6.05,
     "year": 2017
   },
   "stats": {
     "script_lines": 1494,
-    "subtitle_lines": 1669,
+    "subtitle_lines": 1667,
     "matched": 604,
     "cut": 890,
-    "improvised": 1065,
+    "improvised": 1063,
     "script_fidelity_pct": 40.4,
     "screen_fidelity_pct": 36.2
   },
@@ -19850,17 +19850,6 @@
       "script": null,
       "screen": {
         "index": 1065,
-        "start_sec": 3328.159,
-        "end_sec": 3330.759,
-        "text": "-"
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1066,
         "start_sec": 3334.197,
         "end_sec": 3336.699,
         "text": "Fuck."
@@ -19876,7 +19865,7 @@
         "text": "Shit."
       },
       "screen": {
-        "index": 1067,
+        "index": 1066,
         "start_sec": 3334.197,
         "end_sec": 3336.699,
         "text": "Shit."
@@ -19903,7 +19892,7 @@
         "text": "Get out."
       },
       "screen": {
-        "index": 1068,
+        "index": 1067,
         "start_sec": 3346.976,
         "end_sec": 3348.043,
         "text": "Get out."
@@ -19919,7 +19908,7 @@
         "text": "Hey, man, I'm sorry, I--"
       },
       "screen": {
-        "index": 1069,
+        "index": 1068,
         "start_sec": 3349.512,
         "end_sec": 3350.979,
         "text": "Sorry, man."
@@ -19930,7 +19919,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1070,
+        "index": 1069,
         "start_sec": 3350.981,
         "end_sec": 3352.815,
         "text": "Logan..."
@@ -19941,7 +19930,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1071,
+        "index": 1070,
         "start_sec": 3350.981,
         "end_sec": 3352.815,
         "text": "Get out!"
@@ -19952,7 +19941,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1072,
+        "index": 1071,
         "start_sec": 3352.817,
         "end_sec": 3355.384,
         "text": "Yo!"
@@ -19963,7 +19952,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1073,
+        "index": 1072,
         "start_sec": 3352.817,
         "end_sec": 3355.384,
         "text": "Yo, chill, man!"
@@ -19974,7 +19963,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1074,
+        "index": 1073,
         "start_sec": 3352.817,
         "end_sec": 3355.384,
         "text": "Now!"
@@ -19985,10 +19974,21 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1075,
+        "index": 1074,
         "start_sec": 3355.386,
         "end_sec": 3357.286,
         "text": "Get out!"
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 1075,
+        "start_sec": 3355.386,
+        "end_sec": 3357.286,
+        "text": "Chill!"
       }
     },
     {
@@ -20010,17 +20010,6 @@
         "index": 1077,
         "start_sec": 3355.386,
         "end_sec": 3357.286,
-        "text": "Chill!"
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1078,
-        "start_sec": 3355.386,
-        "end_sec": 3357.286,
         "text": "Chill, man!"
       }
     },
@@ -20029,7 +20018,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1079,
+        "index": 1078,
         "start_sec": 3357.288,
         "end_sec": 3359.154,
         "text": "Get out of here!"
@@ -20040,7 +20029,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1080,
+        "index": 1079,
         "start_sec": 3357.288,
         "end_sec": 3359.154,
         "text": "Look, man, chill!"
@@ -20056,7 +20045,7 @@
         "text": "GET THE FUCK OUT OF HERE!!!!"
       },
       "screen": {
-        "index": 1081,
+        "index": 1080,
         "start_sec": 3359.156,
         "end_sec": 3361.023,
         "text": "Get the fuck out of here!"
@@ -20067,7 +20056,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1082,
+        "index": 1081,
         "start_sec": 3359.156,
         "end_sec": 3361.023,
         "text": "Chill!"
@@ -20078,7 +20067,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1083,
+        "index": 1082,
         "start_sec": 3368.398,
         "end_sec": 3371.633,
         "text": "Seizures create anxiety, which can trigger aggression."
@@ -20089,7 +20078,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1084,
+        "index": 1083,
         "start_sec": 3371.635,
         "end_sec": 3374.169,
         "text": "Yeah, but, like, randomly attacking other people?"
@@ -20100,7 +20089,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1085,
+        "index": 1084,
         "start_sec": 3374.171,
         "end_sec": 3376.004,
         "text": "Dean: Oh, it's not random."
@@ -20111,7 +20100,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1086,
+        "index": 1085,
         "start_sec": 3376.006,
         "end_sec": 3377.873,
         "text": "You know, it was your flash."
@@ -20122,7 +20111,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1087,
+        "index": 1086,
         "start_sec": 3377.875,
         "end_sec": 3380.075,
         "text": "That's what set him off."
@@ -20133,7 +20122,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1088,
+        "index": 1087,
         "start_sec": 3380.077,
         "end_sec": 3381.71,
         "text": "Hey."
@@ -20144,7 +20133,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1089,
+        "index": 1088,
         "start_sec": 3380.077,
         "end_sec": 3381.71,
         "text": "Well..."
@@ -20155,7 +20144,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1090,
+        "index": 1089,
         "start_sec": 3381.712,
         "end_sec": 3383.612,
         "text": "Dean: How's he doing?"
@@ -20166,7 +20155,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1091,
+        "index": 1090,
         "start_sec": 3381.712,
         "end_sec": 3383.612,
         "text": "He's much better."
@@ -20177,7 +20166,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1092,
+        "index": 1091,
         "start_sec": 3386.149,
         "end_sec": 3388.851,
         "text": "I imagine that I..."
@@ -20188,7 +20177,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1093,
+        "index": 1092,
         "start_sec": 3388.853,
         "end_sec": 3390.986,
         "text": "Owe you all an apology."
@@ -20199,7 +20188,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1094,
+        "index": 1093,
         "start_sec": 3390.988,
         "end_sec": 3392.654,
         "text": "Missy: No, no, no, we're just"
@@ -20210,7 +20199,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1095,
+        "index": 1094,
         "start_sec": 3392.656,
         "end_sec": 3395.491,
         "text": "very happy that you're yourself again."
@@ -20221,7 +20210,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1096,
+        "index": 1095,
         "start_sec": 3392.656,
         "end_sec": 3395.491,
         "text": "Logan: Yes."
@@ -20270,7 +20259,7 @@
         "text": "Yes."
       },
       "screen": {
-        "index": 1097,
+        "index": 1096,
         "start_sec": 3395.493,
         "end_sec": 3397.059,
         "text": "Yes, I am."
@@ -20281,7 +20270,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1098,
+        "index": 1097,
         "start_sec": 3397.061,
         "end_sec": 3399.928,
         "text": "And I thank god for you, for calming me down."
@@ -20292,7 +20281,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1099,
+        "index": 1098,
         "start_sec": 3401.831,
         "end_sec": 3405.1,
         "text": "I know that I must've frightened you all quite a bit."
@@ -20330,7 +20319,7 @@
         "text": "Are you okay Chris?"
       },
       "screen": {
-        "index": 1100,
+        "index": 1099,
         "start_sec": 3405.102,
         "end_sec": 3406.301,
         "text": "Especially you, Chris."
@@ -20341,7 +20330,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1101,
+        "index": 1100,
         "start_sec": 3407.404,
         "end_sec": 3408.537,
         "text": "No."
@@ -20379,7 +20368,7 @@
         "text": "Yeah seizures don't make people attack people, I'm sorry."
       },
       "screen": {
-        "index": 1102,
+        "index": 1101,
         "start_sec": 3408.539,
         "end_sec": 3410.172,
         "text": "I'm sorry."
@@ -20406,7 +20395,7 @@
         "text": "The flash on your phone must have triggered it."
       },
       "screen": {
-        "index": 1103,
+        "index": 1102,
         "start_sec": 3410.174,
         "end_sec": 3411.407,
         "text": "The flash..."
@@ -20466,7 +20455,7 @@
         "text": "I didn't know."
       },
       "screen": {
-        "index": 1104,
+        "index": 1103,
         "start_sec": 3410.174,
         "end_sec": 3411.407,
         "text": "I didn't know."
@@ -20477,7 +20466,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1105,
+        "index": 1104,
         "start_sec": 3411.409,
         "end_sec": 3413.208,
         "text": "Of course not."
@@ -20488,7 +20477,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1106,
+        "index": 1105,
         "start_sec": 3413.21,
         "end_sec": 3414.843,
         "text": "How could you have?"
@@ -20504,7 +20493,7 @@
         "text": "You shouldn't have been drinking either."
       },
       "screen": {
-        "index": 1107,
+        "index": 1106,
         "start_sec": 3414.845,
         "end_sec": 3416.678,
         "text": "But you shouldn't have been drinking, either."
@@ -20515,7 +20504,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1108,
+        "index": 1107,
         "start_sec": 3416.68,
         "end_sec": 3418.914,
         "text": "Logan: Yes."
@@ -20526,7 +20515,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1109,
+        "index": 1108,
         "start_sec": 3416.68,
         "end_sec": 3418.914,
         "text": "Well..."
@@ -20537,7 +20526,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1110,
+        "index": 1109,
         "start_sec": 3418.916,
         "end_sec": 3423.519,
         "text": "I'm gonna have to let you all get on the rest of the night without the aid of my marvelous wit."
@@ -20548,7 +20537,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1111,
+        "index": 1110,
         "start_sec": 3423.521,
         "end_sec": 3428.19,
         "text": "The whole ordeal has made me quite a bit exhausted."
@@ -20559,7 +20548,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1112,
+        "index": 1111,
         "start_sec": 3428.192,
         "end_sec": 3430.492,
         "text": "Why don't you just get some rest?"
@@ -20570,7 +20559,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1113,
+        "index": 1112,
         "start_sec": 3433.596,
         "end_sec": 3436.365,
         "text": "It was nice meeting you, Chris."
@@ -20597,7 +20586,7 @@
         "text": "Yeah, you too."
       },
       "screen": {
-        "index": 1114,
+        "index": 1113,
         "start_sec": 3436.367,
         "end_sec": 3437.833,
         "text": "Yeah."
@@ -20624,7 +20613,7 @@
         "text": "Brighten the mood?"
       },
       "screen": {
-        "index": 1115,
+        "index": 1114,
         "start_sec": 3439.536,
         "end_sec": 3442.104,
         "text": "Something to lighten the mood?"
@@ -20635,7 +20624,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1116,
+        "index": 1115,
         "start_sec": 3442.106,
         "end_sec": 3445.24,
         "text": "Yes."
@@ -20646,7 +20635,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1117,
+        "index": 1116,
         "start_sec": 3442.106,
         "end_sec": 3445.24,
         "text": "Yeah."
@@ -20662,7 +20651,7 @@
         "text": "Let's go."
       },
       "screen": {
-        "index": 1118,
+        "index": 1117,
         "start_sec": 3442.106,
         "end_sec": 3445.24,
         "text": "Let's get this, uh, party back on track."
@@ -20673,7 +20662,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1119,
+        "index": 1118,
         "start_sec": 3445.242,
         "end_sec": 3448.076,
         "text": "How about sparklers and bingo?"
@@ -20700,7 +20689,7 @@
         "text": "We're going on a walk."
       },
       "screen": {
-        "index": 1120,
+        "index": 1119,
         "start_sec": 3450.814,
         "end_sec": 3452.714,
         "text": "We're gonna go on a walk."
@@ -20711,7 +20700,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1121,
+        "index": 1120,
         "start_sec": 3452.716,
         "end_sec": 3453.982,
         "text": "You sure?"
@@ -20722,7 +20711,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1122,
+        "index": 1121,
         "start_sec": 3457.053,
         "end_sec": 3458.287,
         "text": "Shall we?"
@@ -20738,7 +20727,7 @@
         "text": "My cousin is epileptic."
       },
       "screen": {
-        "index": 1123,
+        "index": 1122,
         "start_sec": 3460.123,
         "end_sec": 3461.457,
         "text": "My cousin's epileptic."
@@ -20749,7 +20738,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1124,
+        "index": 1123,
         "start_sec": 3461.459,
         "end_sec": 3462.958,
         "text": "That wasn't a seizure, all right?"
@@ -20760,7 +20749,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1125,
+        "index": 1124,
         "start_sec": 3464.761,
         "end_sec": 3467.062,
         "text": "My dad's a neurosurgeon, and that's what he said it was."
@@ -20771,7 +20760,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1126,
+        "index": 1125,
         "start_sec": 3467.064,
         "end_sec": 3468.664,
         "text": "I'm inclined to trust..."
@@ -20782,7 +20771,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1127,
+        "index": 1126,
         "start_sec": 3467.064,
         "end_sec": 3468.664,
         "text": "That wasn't a seizure."
@@ -20798,7 +20787,7 @@
         "text": "That wasn't a seizure."
       },
       "screen": {
-        "index": 1128,
+        "index": 1127,
         "start_sec": 3468.666,
         "end_sec": 3470.833,
         "text": "That wasn't a seizure."
@@ -20858,7 +20847,7 @@
         "text": "What?"
       },
       "screen": {
-        "index": 1129,
+        "index": 1128,
         "start_sec": 3468.666,
         "end_sec": 3470.833,
         "text": "What was it, then?"
@@ -20869,7 +20858,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1130,
+        "index": 1129,
         "start_sec": 3470.835,
         "end_sec": 3472.334,
         "text": "How long have you known that guy?"
@@ -20880,7 +20869,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1131,
+        "index": 1130,
         "start_sec": 3473.503,
         "end_sec": 3475.137,
         "text": "I met him today."
@@ -20891,7 +20880,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1132,
+        "index": 1131,
         "start_sec": 3473.503,
         "end_sec": 3475.137,
         "text": "Why?"
@@ -20902,7 +20891,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1133,
+        "index": 1132,
         "start_sec": 3478.809,
         "end_sec": 3482.811,
         "text": "I mean, this is gonna sound weird, but..."
@@ -20913,7 +20902,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1134,
+        "index": 1133,
         "start_sec": 3482.813,
         "end_sec": 3485.647,
         "text": "When he came at me..."
@@ -20924,7 +20913,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1135,
+        "index": 1134,
         "start_sec": 3485.649,
         "end_sec": 3487.983,
         "text": "It felt like I knew him."
@@ -20935,7 +20924,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1136,
+        "index": 1135,
         "start_sec": 3490.019,
         "end_sec": 3492.187,
         "text": "Like you've met Logan before?"
@@ -20946,7 +20935,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1137,
+        "index": 1136,
         "start_sec": 3490.019,
         "end_sec": 3492.187,
         "text": "No, I don't know Logan."
@@ -20957,7 +20946,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1138,
+        "index": 1137,
         "start_sec": 3492.189,
         "end_sec": 3493.956,
         "text": "I knew the guy that come at me."
@@ -20968,7 +20957,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1139,
+        "index": 1138,
         "start_sec": 3503.5,
         "end_sec": 3506.602,
         "text": "I think your mom got in my head."
@@ -21006,7 +20995,7 @@
         "text": "Something doesn't feel right."
       },
       "screen": {
-        "index": 1140,
+        "index": 1139,
         "start_sec": 3503.5,
         "end_sec": 3506.602,
         "text": "Right?"
@@ -21017,7 +21006,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1141,
+        "index": 1140,
         "start_sec": 3506.604,
         "end_sec": 3508.136,
         "text": "I think she got in my head."
@@ -21028,7 +21017,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1142,
+        "index": 1141,
         "start_sec": 3508.138,
         "end_sec": 3510.606,
         "text": "Yeah, and it..."
@@ -21039,7 +21028,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1143,
+        "index": 1142,
         "start_sec": 3508.138,
         "end_sec": 3510.606,
         "text": "And it worked, I thought."
@@ -21066,7 +21055,7 @@
         "text": "No."
       },
       "screen": {
-        "index": 1144,
+        "index": 1143,
         "start_sec": 3510.608,
         "end_sec": 3513.041,
         "text": "No, it did not."
@@ -21077,7 +21066,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1145,
+        "index": 1144,
         "start_sec": 3510.608,
         "end_sec": 3513.041,
         "text": "It didn't work."
@@ -21088,7 +21077,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1146,
+        "index": 1145,
         "start_sec": 3513.043,
         "end_sec": 3517.126,
         "text": "She got in my head, and now I'm thinking all this fucked-up shit that I don't want to think about."
@@ -21099,7 +21088,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1147,
+        "index": 1146,
         "start_sec": 3519.215,
         "end_sec": 3520.682,
         "text": "Like what?"
@@ -21126,7 +21115,7 @@
         "text": "I just..."
       },
       "screen": {
-        "index": 1148,
+        "index": 1147,
         "start_sec": 3534.33,
         "end_sec": 3536.298,
         "text": "I just need to go."
@@ -21362,7 +21351,7 @@
         "text": "If you wanna go then go."
       },
       "screen": {
-        "index": 1149,
+        "index": 1148,
         "start_sec": 3543.239,
         "end_sec": 3545.607,
         "text": "You want to go."
@@ -21373,7 +21362,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1150,
+        "index": 1149,
         "start_sec": 3543.239,
         "end_sec": 3545.607,
         "text": "Mm-hmm."
@@ -21384,7 +21373,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1151,
+        "index": 1150,
         "start_sec": 3547.01,
         "end_sec": 3548.377,
         "text": "Without me."
@@ -21395,7 +21384,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1152,
+        "index": 1151,
         "start_sec": 3549.412,
         "end_sec": 3550.679,
         "text": "Whatever you want."
@@ -21422,7 +21411,7 @@
         "text": "I told you about the night my mom died."
       },
       "screen": {
-        "index": 1153,
+        "index": 1152,
         "start_sec": 3623.92,
         "end_sec": 3626.788,
         "text": "I told you about that night my mom died."
@@ -21438,7 +21427,7 @@
         "text": "How I didn't call 911; didn't go out looking for her."
       },
       "screen": {
-        "index": 1154,
+        "index": 1153,
         "start_sec": 3626.79,
         "end_sec": 3631.159,
         "text": "When I didn't call 911, didn't go out looking for her."
@@ -21449,7 +21438,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1155,
+        "index": 1154,
         "start_sec": 3631.161,
         "end_sec": 3633.662,
         "text": "Yeah."
@@ -21465,7 +21454,7 @@
         "text": "One hour went by, then two, three..."
       },
       "screen": {
-        "index": 1156,
+        "index": 1155,
         "start_sec": 3633.664,
         "end_sec": 3636.131,
         "text": "One hour went by, then two..."
@@ -21476,7 +21465,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1157,
+        "index": 1156,
         "start_sec": 3636.133,
         "end_sec": 3639.501,
         "text": "Then three..."
@@ -21492,7 +21481,7 @@
         "text": "I just sat there..."
       },
       "screen": {
-        "index": 1158,
+        "index": 1157,
         "start_sec": 3639.503,
         "end_sec": 3641.503,
         "text": "And I just sat there."
@@ -21508,7 +21497,7 @@
         "text": "I just watched TV."
       },
       "screen": {
-        "index": 1159,
+        "index": 1158,
         "start_sec": 3643.573,
         "end_sec": 3646.908,
         "text": "I was just watching TV."
@@ -21519,7 +21508,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1160,
+        "index": 1159,
         "start_sec": 3646.91,
         "end_sec": 3648.644,
         "text": "There was nothing you could have done."
@@ -21530,7 +21519,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1161,
+        "index": 1160,
         "start_sec": 3648.646,
         "end_sec": 3652.314,
         "text": "I found out later that, uh..."
@@ -21557,7 +21546,7 @@
         "text": "I found out later she had survived the initial hit."
       },
       "screen": {
-        "index": 1162,
+        "index": 1161,
         "start_sec": 3652.316,
         "end_sec": 3654.716,
         "text": "She had survived the initial hit."
@@ -21573,7 +21562,7 @@
         "text": "She laid there bleeding by the side of the road all night, cold and alone."
       },
       "screen": {
-        "index": 1163,
+        "index": 1162,
         "start_sec": 3659.689,
         "end_sec": 3664.726,
         "text": "She laid there bleeding by the side of the road, cold and alone."
@@ -21589,7 +21578,7 @@
         "text": "And that's how she died in the early morning..."
       },
       "screen": {
-        "index": 1164,
+        "index": 1163,
         "start_sec": 3668.164,
         "end_sec": 3671.166,
         "text": "That's how she died in the early morning, cold and alone."
@@ -21616,7 +21605,7 @@
         "text": "And I was watching TV."
       },
       "screen": {
-        "index": 1165,
+        "index": 1164,
         "start_sec": 3673.336,
         "end_sec": 3675.337,
         "text": "And I was watching TV."
@@ -21627,7 +21616,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1166,
+        "index": 1165,
         "start_sec": 3677.607,
         "end_sec": 3679.541,
         "text": "You were just a little kid."
@@ -21638,7 +21627,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1167,
+        "index": 1166,
         "start_sec": 3677.607,
         "end_sec": 3682.511,
         "text": "There was time, there was time, there was time, there was time."
@@ -21654,7 +21643,7 @@
         "text": "There was time."
       },
       "screen": {
-        "index": 1168,
+        "index": 1167,
         "start_sec": 3682.513,
         "end_sec": 3685.447,
         "text": "There was time."
@@ -21670,7 +21659,7 @@
         "text": "If someone was looking for her, there was time."
       },
       "screen": {
-        "index": 1169,
+        "index": 1168,
         "start_sec": 3685.449,
         "end_sec": 3687.315,
         "text": "There was time, if somebody was looking for her."
@@ -21686,7 +21675,7 @@
         "text": "But no one was looking."
       },
       "screen": {
-        "index": 1170,
+        "index": 1169,
         "start_sec": 3687.317,
         "end_sec": 3690.686,
         "text": "There was time, but nobody, nobody, nobody was looking."
@@ -21702,7 +21691,7 @@
         "text": "You were just a kid."
       },
       "screen": {
-        "index": 1171,
+        "index": 1170,
         "start_sec": 3700.029,
         "end_sec": 3702.33,
         "text": "You're all I got."
@@ -21740,7 +21729,7 @@
         "text": "So, I'm not gonna leave here without you."
       },
       "screen": {
-        "index": 1172,
+        "index": 1171,
         "start_sec": 3702.332,
         "end_sec": 3704.132,
         "text": "I'm not gonna leave here without you."
@@ -21756,7 +21745,7 @@
         "text": "I`m not going to abandon you."
       },
       "screen": {
-        "index": 1173,
+        "index": 1172,
         "start_sec": 3704.134,
         "end_sec": 3705.734,
         "text": "I'm not gonna abandon you, okay?"
@@ -21767,7 +21756,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1174,
+        "index": 1173,
         "start_sec": 3706.803,
         "end_sec": 3708.537,
         "text": "You're not?"
@@ -21778,7 +21767,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1175,
+        "index": 1174,
         "start_sec": 3708.539,
         "end_sec": 3710.072,
         "text": "No, no, no."
@@ -21789,10 +21778,21 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1176,
+        "index": 1175,
         "start_sec": 3710.074,
         "end_sec": 3712.24,
         "text": "No, I'm not."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 1176,
+        "start_sec": 3710.074,
+        "end_sec": 3712.24,
+        "text": "No."
       }
     },
     {
@@ -21812,17 +21812,6 @@
       "script": null,
       "screen": {
         "index": 1178,
-        "start_sec": 3710.074,
-        "end_sec": 3712.24,
-        "text": "No."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1179,
         "start_sec": 3721.35,
         "end_sec": 3723.819,
         "text": "Oh, my god..."
@@ -21833,7 +21822,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1180,
+        "index": 1179,
         "start_sec": 3723.821,
         "end_sec": 3726.388,
         "text": "You scared me."
@@ -21844,7 +21833,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1181,
+        "index": 1180,
         "start_sec": 3729.492,
         "end_sec": 3731.827,
         "text": "Let's go home."
@@ -21855,7 +21844,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1182,
+        "index": 1181,
         "start_sec": 3732.895,
         "end_sec": 3734.73,
         "text": "What?"
@@ -21904,7 +21893,7 @@
         "text": "Let's go back home."
       },
       "screen": {
-        "index": 1183,
+        "index": 1182,
         "start_sec": 3734.732,
         "end_sec": 3736.164,
         "text": "Let's go home."
@@ -21915,7 +21904,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1184,
+        "index": 1183,
         "start_sec": 3736.166,
         "end_sec": 3737.866,
         "text": "'Cause this sucks."
@@ -21964,7 +21953,7 @@
         "text": "This sucks."
       },
       "screen": {
-        "index": 1185,
+        "index": 1184,
         "start_sec": 3739.436,
         "end_sec": 3740.936,
         "text": "This sucks."
@@ -21975,7 +21964,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1186,
+        "index": 1185,
         "start_sec": 3739.436,
         "end_sec": 3740.936,
         "text": "Let's go home."
@@ -22002,7 +21991,7 @@
         "text": "I'll make something up."
       },
       "screen": {
-        "index": 1187,
+        "index": 1186,
         "start_sec": 3740.938,
         "end_sec": 3742.938,
         "text": "I'll make something up."
@@ -22018,7 +22007,7 @@
         "text": "I love you."
       },
       "screen": {
-        "index": 1188,
+        "index": 1187,
         "start_sec": 3744.44,
         "end_sec": 3746.308,
         "text": "I love you."
@@ -22034,7 +22023,7 @@
         "text": "I love you too."
       },
       "screen": {
-        "index": 1189,
+        "index": 1188,
         "start_sec": 3747.376,
         "end_sec": 3748.977,
         "text": "I love you, too, baby."
@@ -22045,7 +22034,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1190,
+        "index": 1189,
         "start_sec": 3766.696,
         "end_sec": 3767.696,
         "text": "Good night."
@@ -22056,7 +22045,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1191,
+        "index": 1190,
         "start_sec": 3766.696,
         "end_sec": 3767.696,
         "text": "Thank you."
@@ -22067,7 +22056,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1192,
+        "index": 1191,
         "start_sec": 3767.698,
         "end_sec": 3768.93,
         "text": "Come on, sweetie."
@@ -22105,7 +22094,7 @@
         "text": "Bye Chris!"
       },
       "screen": {
-        "index": 1193,
+        "index": 1192,
         "start_sec": 3770.901,
         "end_sec": 3772.134,
         "text": "Good night, Chris!"
@@ -22121,7 +22110,7 @@
         "text": "It was a pleasure meeting you."
       },
       "screen": {
-        "index": 1194,
+        "index": 1193,
         "start_sec": 3772.136,
         "end_sec": 3773.535,
         "text": "It was great to meet you."
@@ -22132,7 +22121,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1195,
+        "index": 1194,
         "start_sec": 3823.152,
         "end_sec": 3824.386,
         "text": "Hmm."
@@ -22143,7 +22132,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1196,
+        "index": 1195,
         "start_sec": 3839.168,
         "end_sec": 3841.102,
         "text": "Asshole."
@@ -22154,7 +22143,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1197,
+        "index": 1196,
         "start_sec": 3843.974,
         "end_sec": 3845.207,
         "text": "Yo!"
@@ -22203,7 +22192,7 @@
         "text": "That's Dre."
       },
       "screen": {
-        "index": 1198,
+        "index": 1197,
         "start_sec": 3845.209,
         "end_sec": 3846.541,
         "text": "That's dre."
@@ -22219,7 +22208,7 @@
         "text": "Dre?"
       },
       "screen": {
-        "index": 1199,
+        "index": 1198,
         "start_sec": 3846.543,
         "end_sec": 3847.809,
         "text": "Chris: Dre?"
@@ -22246,7 +22235,7 @@
         "text": "Hayworth!"
       },
       "screen": {
-        "index": 1200,
+        "index": 1199,
         "start_sec": 3847.811,
         "end_sec": 3849.377,
         "text": "Andre Hayworth."
@@ -22273,7 +22262,7 @@
         "text": "He used to kick it with Veronica."
       },
       "screen": {
-        "index": 1201,
+        "index": 1200,
         "start_sec": 3849.379,
         "end_sec": 3851.78,
         "text": "Used to kick it with Veronica?"
@@ -22289,7 +22278,7 @@
         "text": "Veronica from..."
       },
       "screen": {
-        "index": 1202,
+        "index": 1201,
         "start_sec": 3849.379,
         "end_sec": 3851.78,
         "text": "Veronica from what?"
@@ -22305,7 +22294,7 @@
         "text": "...Teresa's sister!"
       },
       "screen": {
-        "index": 1203,
+        "index": 1202,
         "start_sec": 3851.782,
         "end_sec": 3854.349,
         "text": "Teresa's sister that worked at the movie theater on 8th."
@@ -22343,7 +22332,7 @@
         "text": "Yeah."
       },
       "screen": {
-        "index": 1204,
+        "index": 1203,
         "start_sec": 3854.351,
         "end_sec": 3857.152,
         "text": "Yeah."
@@ -22359,7 +22348,7 @@
         "text": "That is him."
       },
       "screen": {
-        "index": 1205,
+        "index": 1204,
         "start_sec": 3854.351,
         "end_sec": 3857.152,
         "text": "Yeah, that is him, that is him."
@@ -22375,7 +22364,7 @@
         "text": "But..."
       },
       "screen": {
-        "index": 1206,
+        "index": 1205,
         "start_sec": 3857.154,
         "end_sec": 3858.687,
         "text": "But wait-wait-wait-wait-wait."
@@ -22386,7 +22375,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1207,
+        "index": 1206,
         "start_sec": 3858.689,
         "end_sec": 3861.323,
         "text": "This is so fuckin'..."
@@ -22413,7 +22402,7 @@
         "text": "This is so fuckin' crazy."
       },
       "screen": {
-        "index": 1208,
+        "index": 1207,
         "start_sec": 3858.689,
         "end_sec": 3861.323,
         "text": "Fuckin' crazy."
@@ -22424,7 +22413,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1209,
+        "index": 1208,
         "start_sec": 3861.325,
         "end_sec": 3863.291,
         "text": "Yo..."
@@ -22440,7 +22429,7 @@
         "text": "He's different now."
       },
       "screen": {
-        "index": 1210,
+        "index": 1209,
         "start_sec": 3861.325,
         "end_sec": 3863.291,
         "text": "he's different."
@@ -22451,7 +22440,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1211,
+        "index": 1210,
         "start_sec": 3863.293,
         "end_sec": 3864.359,
         "text": "No shit."
@@ -22566,7 +22555,7 @@
         "text": "He's--"
       },
       "screen": {
-        "index": 1212,
+        "index": 1211,
         "start_sec": 3864.361,
         "end_sec": 3865.961,
         "text": "Why is he dressed like that?"
@@ -22577,7 +22566,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1213,
+        "index": 1212,
         "start_sec": 3865.963,
         "end_sec": 3867.395,
         "text": "It's not that."
@@ -22588,7 +22577,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1214,
+        "index": 1213,
         "start_sec": 3865.963,
         "end_sec": 3867.395,
         "text": "It's everything."
@@ -22599,7 +22588,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1215,
+        "index": 1214,
         "start_sec": 3867.397,
         "end_sec": 3870.732,
         "text": "He came to the party with a white woman like 30 years older than him."
@@ -22610,7 +22599,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1216,
+        "index": 1215,
         "start_sec": 3870.734,
         "end_sec": 3872.033,
         "text": "Sex slave!"
@@ -22621,7 +22610,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1217,
+        "index": 1216,
         "start_sec": 3872.035,
         "end_sec": 3874.069,
         "text": "Oh, shit!"
@@ -22632,7 +22621,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1218,
+        "index": 1217,
         "start_sec": 3874.071,
         "end_sec": 3876.071,
         "text": "Chris, you got to get the fuck up out of there, man."
@@ -22648,7 +22637,7 @@
         "text": "Chris, you in a fucked up Eyes Wide Shut situation."
       },
       "screen": {
-        "index": 1219,
+        "index": 1218,
         "start_sec": 3876.073,
         "end_sec": 3878.807,
         "text": "You in some \"eyes wide shut\" situation."
@@ -22659,7 +22648,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1220,
+        "index": 1219,
         "start_sec": 3876.073,
         "end_sec": 3878.807,
         "text": "Leave, motherfuck..."
@@ -22670,7 +22659,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1221,
+        "index": 1220,
         "start_sec": 3878.809,
         "end_sec": 3880.141,
         "text": "Yo?"
@@ -22681,7 +22670,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1222,
+        "index": 1221,
         "start_sec": 3880.143,
         "end_sec": 3881.91,
         "text": "You gonna be a sl..."
@@ -22692,7 +22681,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1223,
+        "index": 1222,
         "start_sec": 3880.143,
         "end_sec": 3881.91,
         "text": "hello?"
@@ -22703,7 +22692,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1224,
+        "index": 1223,
         "start_sec": 3881.912,
         "end_sec": 3885.38,
         "text": "Chris?"
@@ -22714,7 +22703,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1225,
+        "index": 1224,
         "start_sec": 3881.912,
         "end_sec": 3885.38,
         "text": "Oh, oh, shit, his battery must have fuckin' died."
@@ -22725,7 +22714,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1226,
+        "index": 1225,
         "start_sec": 3886.649,
         "end_sec": 3888.183,
         "text": "Hey, handsome."
@@ -22736,7 +22725,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1227,
+        "index": 1226,
         "start_sec": 3888.185,
         "end_sec": 3890.352,
         "text": "Are you packing?"
@@ -22747,7 +22736,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1228,
+        "index": 1227,
         "start_sec": 3888.185,
         "end_sec": 3890.352,
         "text": "Rose, we got to go."
@@ -22758,10 +22747,21 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1229,
+        "index": 1228,
         "start_sec": 3890.354,
         "end_sec": 3891.887,
         "text": "We got to go now."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 1229,
+        "start_sec": 3891.889,
+        "end_sec": 3893.421,
+        "text": "Okay."
       }
     },
     {
@@ -22781,17 +22781,6 @@
       "script": null,
       "screen": {
         "index": 1231,
-        "start_sec": 3891.889,
-        "end_sec": 3893.421,
-        "text": "Okay."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1232,
         "start_sec": 3893.423,
         "end_sec": 3895.257,
         "text": "Is everything okay?"
@@ -22807,7 +22796,7 @@
         "text": "You need to--."
       },
       "screen": {
-        "index": 1233,
+        "index": 1232,
         "start_sec": 3893.423,
         "end_sec": 3897.659,
         "text": "I'll tell you in the car, but we got to go right now."
@@ -22818,7 +22807,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1234,
+        "index": 1233,
         "start_sec": 3897.661,
         "end_sec": 3898.927,
         "text": "Is that okay?"
@@ -22829,7 +22818,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1235,
+        "index": 1234,
         "start_sec": 3897.661,
         "end_sec": 3898.927,
         "text": "Okay."
@@ -22840,7 +22829,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1236,
+        "index": 1235,
         "start_sec": 3897.661,
         "end_sec": 3898.927,
         "text": "Yeah."
@@ -22851,7 +22840,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1237,
+        "index": 1236,
         "start_sec": 3898.929,
         "end_sec": 3901.897,
         "text": "Uh, let me go get my bag."
@@ -22862,7 +22851,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1238,
+        "index": 1237,
         "start_sec": 3898.929,
         "end_sec": 3901.897,
         "text": "Okay."
@@ -22873,7 +22862,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1239,
+        "index": 1238,
         "start_sec": 3901.899,
         "end_sec": 3903.431,
         "text": "Okay."
@@ -22884,7 +22873,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1240,
+        "index": 1239,
         "start_sec": 3906.836,
         "end_sec": 3908.103,
         "text": "Shit."
@@ -22895,7 +22884,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1241,
+        "index": 1240,
         "start_sec": 4000.83,
         "end_sec": 4002.43,
         "text": "Hey."
@@ -22911,7 +22900,7 @@
         "text": "What are you doing?"
       },
       "screen": {
-        "index": 1242,
+        "index": 1241,
         "start_sec": 4000.83,
         "end_sec": 4002.43,
         "text": "Are you ready?"
@@ -22922,7 +22911,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1243,
+        "index": 1242,
         "start_sec": 4002.432,
         "end_sec": 4004.432,
         "text": "Yeah, yeah, I was just looking..."
@@ -22933,7 +22922,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1244,
+        "index": 1243,
         "start_sec": 4004.434,
         "end_sec": 4006.534,
         "text": "Just looking for my camera."
@@ -22949,7 +22938,7 @@
         "text": "Um..."
       },
       "screen": {
-        "index": 1245,
+        "index": 1244,
         "start_sec": 4004.434,
         "end_sec": 4006.534,
         "text": "Um..."
@@ -22960,7 +22949,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1246,
+        "index": 1245,
         "start_sec": 4008.704,
         "end_sec": 4010.472,
         "text": "It's right here."
@@ -22987,7 +22976,7 @@
         "text": "Where are the keys..?"
       },
       "screen": {
-        "index": 1247,
+        "index": 1246,
         "start_sec": 4010.474,
         "end_sec": 4012.64,
         "text": "Have you got the keys?"
@@ -22998,7 +22987,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1248,
+        "index": 1247,
         "start_sec": 4010.474,
         "end_sec": 4012.64,
         "text": "I'm gonna put the..."
@@ -23014,7 +23003,7 @@
         "text": "I gotta put our bags in the trunk."
       },
       "screen": {
-        "index": 1249,
+        "index": 1248,
         "start_sec": 4010.474,
         "end_sec": 4012.64,
         "text": "the bags"
@@ -23025,7 +23014,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1250,
+        "index": 1249,
         "start_sec": 4012.642,
         "end_sec": 4014.209,
         "text": "in the trunk real quick."
@@ -23036,7 +23025,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1251,
+        "index": 1250,
         "start_sec": 4012.642,
         "end_sec": 4014.209,
         "text": "Okay."
@@ -23047,7 +23036,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1252,
+        "index": 1251,
         "start_sec": 4012.642,
         "end_sec": 4014.209,
         "text": "Um..."
@@ -23058,7 +23047,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1253,
+        "index": 1252,
         "start_sec": 4014.211,
         "end_sec": 4016.311,
         "text": "Yeah, they are in here somewhere."
@@ -23096,7 +23085,7 @@
         "text": "I was just looking for them."
       },
       "screen": {
-        "index": 1254,
+        "index": 1253,
         "start_sec": 4016.313,
         "end_sec": 4018.313,
         "text": "It's just a matter of finding them."
@@ -23107,7 +23096,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1255,
+        "index": 1254,
         "start_sec": 4018.315,
         "end_sec": 4020.315,
         "text": "Yeah."
@@ -23118,10 +23107,21 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1256,
+        "index": 1255,
         "start_sec": 4018.315,
         "end_sec": 4020.315,
         "text": "Are you okay?"
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 1256,
+        "start_sec": 4020.317,
+        "end_sec": 4023.084,
+        "text": "Yeah."
       }
     },
     {
@@ -23143,17 +23143,6 @@
         "index": 1258,
         "start_sec": 4020.317,
         "end_sec": 4023.084,
-        "text": "Yeah."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1259,
-        "start_sec": 4020.317,
-        "end_sec": 4023.084,
         "text": "Okay."
       }
     },
@@ -23162,7 +23151,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1260,
+        "index": 1259,
         "start_sec": 4024.22,
         "end_sec": 4026.354,
         "text": "Might take me a second."
@@ -23173,7 +23162,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1261,
+        "index": 1260,
         "start_sec": 4026.356,
         "end_sec": 4028.823,
         "text": "Hey, uh..."
@@ -23184,7 +23173,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1262,
+        "index": 1261,
         "start_sec": 4028.825,
         "end_sec": 4030.825,
         "text": "What, you can't find those keys?"
@@ -23195,7 +23184,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1263,
+        "index": 1262,
         "start_sec": 4028.825,
         "end_sec": 4030.825,
         "text": "Hmm?"
@@ -23206,7 +23195,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1264,
+        "index": 1263,
         "start_sec": 4030.827,
         "end_sec": 4033.461,
         "text": "No."
@@ -23217,7 +23206,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1265,
+        "index": 1264,
         "start_sec": 4030.827,
         "end_sec": 4033.461,
         "text": "I can never find them."
@@ -23228,7 +23217,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1266,
+        "index": 1265,
         "start_sec": 4030.827,
         "end_sec": 4033.461,
         "text": "Let's do this on the move."
@@ -23239,7 +23228,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1267,
+        "index": 1266,
         "start_sec": 4033.463,
         "end_sec": 4035.063,
         "text": "Uh, yeah."
@@ -23266,7 +23255,7 @@
         "text": "Chris..."
       },
       "screen": {
-        "index": 1268,
+        "index": 1267,
         "start_sec": 4040.336,
         "end_sec": 4042.237,
         "text": "Chris..."
@@ -23277,7 +23266,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1269,
+        "index": 1268,
         "start_sec": 4040.336,
         "end_sec": 4042.237,
         "text": "Just get the keys."
@@ -23288,7 +23277,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1270,
+        "index": 1269,
         "start_sec": 4042.239,
         "end_sec": 4044.406,
         "text": "Jeremy: Yo."
@@ -23326,7 +23315,7 @@
         "text": "Where are you going?"
       },
       "screen": {
-        "index": 1271,
+        "index": 1270,
         "start_sec": 4042.239,
         "end_sec": 4044.406,
         "text": "Where you going?"
@@ -23337,7 +23326,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1272,
+        "index": 1271,
         "start_sec": 4042.239,
         "end_sec": 4044.406,
         "text": "Yo, man."
@@ -23353,7 +23342,7 @@
         "text": "The party's just getting started."
       },
       "screen": {
-        "index": 1273,
+        "index": 1272,
         "start_sec": 4044.408,
         "end_sec": 4045.74,
         "text": "The party was just getting started."
@@ -23364,7 +23353,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1274,
+        "index": 1273,
         "start_sec": 4045.742,
         "end_sec": 4048.009,
         "text": "Just putting the bags in the car, man."
@@ -23375,7 +23364,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1275,
+        "index": 1274,
         "start_sec": 4048.011,
         "end_sec": 4050.011,
         "text": "Would anyone like tea?"
@@ -23413,7 +23402,7 @@
         "text": "I'm good."
       },
       "screen": {
-        "index": 1276,
+        "index": 1275,
         "start_sec": 4050.013,
         "end_sec": 4051.479,
         "text": "Nah, I'm good."
@@ -23462,7 +23451,7 @@
         "text": "You're leaving us."
       },
       "screen": {
-        "index": 1277,
+        "index": 1276,
         "start_sec": 4050.013,
         "end_sec": 4051.479,
         "text": "We're leaving, actually."
@@ -23473,7 +23462,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1278,
+        "index": 1277,
         "start_sec": 4051.481,
         "end_sec": 4053.915,
         "text": "Really?"
@@ -23484,7 +23473,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1279,
+        "index": 1278,
         "start_sec": 4051.481,
         "end_sec": 4053.915,
         "text": "Why?"
@@ -23511,7 +23500,7 @@
         "text": "Is something wrong?"
       },
       "screen": {
-        "index": 1280,
+        "index": 1279,
         "start_sec": 4051.481,
         "end_sec": 4053.915,
         "text": "Is something wrong?"
@@ -23522,7 +23511,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1281,
+        "index": 1280,
         "start_sec": 4053.917,
         "end_sec": 4055.016,
         "text": "Rose?"
@@ -23582,7 +23571,7 @@
         "text": "He needs to go to the vet first thing in the"
       },
       "screen": {
-        "index": 1282,
+        "index": 1281,
         "start_sec": 4055.018,
         "end_sec": 4059.254,
         "text": "Rose: His dog got really sick, so he has to be at the vet first thing in the morning."
@@ -23593,7 +23582,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1283,
+        "index": 1282,
         "start_sec": 4059.256,
         "end_sec": 4061.056,
         "text": "Missy: Oh."
@@ -23604,7 +23593,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1284,
+        "index": 1283,
         "start_sec": 4059.256,
         "end_sec": 4061.056,
         "text": "-Sorry."
@@ -23615,7 +23604,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1285,
+        "index": 1284,
         "start_sec": 4059.256,
         "end_sec": 4061.056,
         "text": "Rose: Yeah."
@@ -23626,7 +23615,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1286,
+        "index": 1285,
         "start_sec": 4061.058,
         "end_sec": 4062.557,
         "text": "Missy: Oh, how terrible."
@@ -23637,7 +23626,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1287,
+        "index": 1286,
         "start_sec": 4062.559,
         "end_sec": 4065.76,
         "text": "Rose, the keys."
@@ -23648,7 +23637,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1288,
+        "index": 1287,
         "start_sec": 4062.559,
         "end_sec": 4065.76,
         "text": "Looking."
@@ -23659,7 +23648,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1289,
+        "index": 1288,
         "start_sec": 4070.399,
         "end_sec": 4071.466,
         "text": "Rose?"
@@ -23675,7 +23664,7 @@
         "text": "What is your purpose, Chris?"
       },
       "screen": {
-        "index": 1290,
+        "index": 1289,
         "start_sec": 4080.777,
         "end_sec": 4083.111,
         "text": "What is your purpose, Chris?"
@@ -23691,7 +23680,7 @@
         "text": "What?"
       },
       "screen": {
-        "index": 1291,
+        "index": 1290,
         "start_sec": 4084.38,
         "end_sec": 4085.68,
         "text": "What?"
@@ -23707,7 +23696,7 @@
         "text": "In life?"
       },
       "screen": {
-        "index": 1292,
+        "index": 1291,
         "start_sec": 4088.284,
         "end_sec": 4091.086,
         "text": "In life."
@@ -23723,7 +23712,7 @@
         "text": "What is your purpose..?"
       },
       "screen": {
-        "index": 1293,
+        "index": 1292,
         "start_sec": 4088.284,
         "end_sec": 4091.086,
         "text": "What is your purpose?"
@@ -23734,7 +23723,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1294,
+        "index": 1293,
         "start_sec": 4092.221,
         "end_sec": 4094.055,
         "text": "Right now it's f..."
@@ -23750,7 +23739,7 @@
         "text": "Right now, it's finding the keys."
       },
       "screen": {
-        "index": 1295,
+        "index": 1294,
         "start_sec": 4094.057,
         "end_sec": 4095.79,
         "text": "It's finding those keys."
@@ -23761,7 +23750,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1296,
+        "index": 1295,
         "start_sec": 4094.057,
         "end_sec": 4095.79,
         "text": "Yeah?"
@@ -23772,7 +23761,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1297,
+        "index": 1296,
         "start_sec": 4095.792,
         "end_sec": 4099.294,
         "text": "Dean: Huh."
@@ -23799,7 +23788,7 @@
         "text": "Fire has mesmerized man since the Stone Age."
       },
       "screen": {
-        "index": 1298,
+        "index": 1297,
         "start_sec": 4095.792,
         "end_sec": 4099.294,
         "text": "Fire."
@@ -23815,7 +23804,7 @@
         "text": "It is a reflection of our impermanence in the world."
       },
       "screen": {
-        "index": 1299,
+        "index": 1298,
         "start_sec": 4099.296,
         "end_sec": 4102.23,
         "text": "It's a reflection of our own mortality."
@@ -23831,7 +23820,7 @@
         "text": "Fire is born, it breathes and then it dies."
       },
       "screen": {
-        "index": 1300,
+        "index": 1299,
         "start_sec": 4102.232,
         "end_sec": 4104.232,
         "text": "We're born, we breathe,"
@@ -23842,7 +23831,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1301,
+        "index": 1300,
         "start_sec": 4104.234,
         "end_sec": 4106.468,
         "text": "then we die."
@@ -23858,7 +23847,7 @@
         "text": "Rose..."
       },
       "screen": {
-        "index": 1302,
+        "index": 1301,
         "start_sec": 4104.234,
         "end_sec": 4106.468,
         "text": "Rose?"
@@ -23874,7 +23863,7 @@
         "text": "I'm looking."
       },
       "screen": {
-        "index": 1303,
+        "index": 1302,
         "start_sec": 4107.636,
         "end_sec": 4109.304,
         "text": "I'm looking."
@@ -23885,7 +23874,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1304,
+        "index": 1303,
         "start_sec": 4109.306,
         "end_sec": 4113.441,
         "text": "Dean: Even the sun will die someday."
@@ -23896,7 +23885,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1305,
+        "index": 1304,
         "start_sec": 4114.477,
         "end_sec": 4116.978,
         "text": "But we are divine."
@@ -23907,7 +23896,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1306,
+        "index": 1305,
         "start_sec": 4116.98,
         "end_sec": 4121.049,
         "text": "We are the gods trapped in cocoons."
@@ -23923,7 +23912,7 @@
         "text": "Rose, what is this shit?!"
       },
       "screen": {
-        "index": 1307,
+        "index": 1306,
         "start_sec": 4121.051,
         "end_sec": 4122.35,
         "text": "Rose?"
@@ -23934,7 +23923,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1308,
+        "index": 1307,
         "start_sec": 4123.452,
         "end_sec": 4124.953,
         "text": "I don't know where they are."
@@ -24016,7 +24005,7 @@
         "text": "--Rose.--"
       },
       "screen": {
-        "index": 1309,
+        "index": 1308,
         "start_sec": 4124.955,
         "end_sec": 4127.155,
         "text": "Rose?"
@@ -24027,7 +24016,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1310,
+        "index": 1309,
         "start_sec": 4124.955,
         "end_sec": 4127.155,
         "text": "Rose!"
@@ -24038,7 +24027,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1311,
+        "index": 1310,
         "start_sec": 4127.157,
         "end_sec": 4128.923,
         "text": "Rose, give me those keys!"
@@ -24049,7 +24038,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1312,
+        "index": 1311,
         "start_sec": 4128.925,
         "end_sec": 4131.259,
         "text": "Rose, give me..."
@@ -24060,7 +24049,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1313,
+        "index": 1312,
         "start_sec": 4131.261,
         "end_sec": 4132.794,
         "text": "Give me those keys."
@@ -24071,7 +24060,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1314,
+        "index": 1313,
         "start_sec": 4131.261,
         "end_sec": 4132.794,
         "text": "Rose, now!"
@@ -24082,7 +24071,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1315,
+        "index": 1314,
         "start_sec": 4132.796,
         "end_sec": 4134.629,
         "text": "Now!"
@@ -24093,7 +24082,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1316,
+        "index": 1315,
         "start_sec": 4132.796,
         "end_sec": 4134.629,
         "text": "The keys!"
@@ -24175,7 +24164,7 @@
         "text": "Whoa!"
       },
       "screen": {
-        "index": 1317,
+        "index": 1316,
         "start_sec": 4134.631,
         "end_sec": 4137.332,
         "text": "Jeremy: Whoa!"
@@ -24191,7 +24180,7 @@
         "text": "Be careful, bro."
       },
       "screen": {
-        "index": 1318,
+        "index": 1317,
         "start_sec": 4134.631,
         "end_sec": 4137.332,
         "text": "Be careful, bro."
@@ -24202,7 +24191,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1319,
+        "index": 1318,
         "start_sec": 4134.631,
         "end_sec": 4137.332,
         "text": "Rose: Hey."
@@ -24229,7 +24218,7 @@
         "text": "What?"
       },
       "screen": {
-        "index": 1320,
+        "index": 1319,
         "start_sec": 4137.334,
         "end_sec": 4140.969,
         "text": "What the fuck?"
@@ -24245,7 +24234,7 @@
         "text": "I'm not doing anything."
       },
       "screen": {
-        "index": 1321,
+        "index": 1320,
         "start_sec": 4137.334,
         "end_sec": 4140.969,
         "text": "I didn't do anything."
@@ -24338,7 +24327,7 @@
         "text": "Rose!"
       },
       "screen": {
-        "index": 1322,
+        "index": 1321,
         "start_sec": 4140.971,
         "end_sec": 4143.371,
         "text": "Rose: What the fuck is going on?"
@@ -24354,7 +24343,7 @@
         "text": "The keys!!!"
       },
       "screen": {
-        "index": 1323,
+        "index": 1322,
         "start_sec": 4150.779,
         "end_sec": 4152.747,
         "text": "Where are those keys, rose?"
@@ -24381,7 +24370,7 @@
         "text": "You know I can't give you the keys."
       },
       "screen": {
-        "index": 1324,
+        "index": 1323,
         "start_sec": 4156.185,
         "end_sec": 4158.82,
         "text": "You know I can't give you the keys, right, babe?"
@@ -24392,7 +24381,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1325,
+        "index": 1324,
         "start_sec": 4176.273,
         "end_sec": 4177.539,
         "text": "Come on."
@@ -24408,7 +24397,7 @@
         "text": "Oh shit!"
       },
       "screen": {
-        "index": 1326,
+        "index": 1325,
         "start_sec": 4186.382,
         "end_sec": 4188.883,
         "text": "Jeremy: Oh-ho, shit!"
@@ -24424,7 +24413,7 @@
         "text": "Is he hurt?"
       },
       "screen": {
-        "index": 1327,
+        "index": 1326,
         "start_sec": 4188.885,
         "end_sec": 4191.686,
         "text": "Missy: Is he hurt?"
@@ -24451,7 +24440,7 @@
         "text": "Did you see him drop?"
       },
       "screen": {
-        "index": 1328,
+        "index": 1327,
         "start_sec": 4188.885,
         "end_sec": 4191.686,
         "text": "Did you see him drop?"
@@ -24462,7 +24451,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1329,
+        "index": 1328,
         "start_sec": 4191.688,
         "end_sec": 4194.022,
         "text": "Yes, I did."
@@ -24588,7 +24577,7 @@
         "text": "Jeremy, get the legs."
       },
       "screen": {
-        "index": 1330,
+        "index": 1329,
         "start_sec": 4191.688,
         "end_sec": 4194.022,
         "text": "Jeremy, grab his legs, please."
@@ -24599,7 +24588,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1331,
+        "index": 1330,
         "start_sec": 4194.024,
         "end_sec": 4196.291,
         "text": "Take him downstairs."
@@ -24615,7 +24604,7 @@
         "text": "Dean, help him."
       },
       "screen": {
-        "index": 1332,
+        "index": 1331,
         "start_sec": 4194.024,
         "end_sec": 4196.291,
         "text": "Dean, help him."
@@ -24631,7 +24620,7 @@
         "text": "I can take him alone."
       },
       "screen": {
-        "index": 1333,
+        "index": 1332,
         "start_sec": 4196.293,
         "end_sec": 4199.027,
         "text": "I can get him alone."
@@ -24647,7 +24636,7 @@
         "text": "No."
       },
       "screen": {
-        "index": 1334,
+        "index": 1333,
         "start_sec": 4196.293,
         "end_sec": 4200.128,
         "text": "No, you can't."
@@ -24663,7 +24652,7 @@
         "text": "We've already damaged him enough."
       },
       "screen": {
-        "index": 1335,
+        "index": 1334,
         "start_sec": 4196.293,
         "end_sec": 4200.128,
         "text": "You've already damaged him enough."
@@ -24674,7 +24663,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1336,
+        "index": 1335,
         "start_sec": 4200.13,
         "end_sec": 4201.529,
         "text": "Okay, fine."
@@ -24685,7 +24674,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1337,
+        "index": 1336,
         "start_sec": 4202.832,
         "end_sec": 4204.866,
         "text": "Jeremy: Okay."
@@ -24696,7 +24685,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1338,
+        "index": 1337,
         "start_sec": 4204.868,
         "end_sec": 4207.001,
         "text": "You ready?"
@@ -24707,7 +24696,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1339,
+        "index": 1338,
         "start_sec": 4204.868,
         "end_sec": 4207.001,
         "text": "Missy: Mind his head."
@@ -24718,7 +24707,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1340,
+        "index": 1339,
         "start_sec": 4217.379,
         "end_sec": 4218.646,
         "text": "Missy: Easy."
@@ -24778,7 +24767,7 @@
         "text": "You're going to drop him."
       },
       "screen": {
-        "index": 1341,
+        "index": 1340,
         "start_sec": 4218.648,
         "end_sec": 4219.847,
         "text": "Dean: You're gonna drop him."
@@ -24794,7 +24783,7 @@
         "text": "No I'm not."
       },
       "screen": {
-        "index": 1342,
+        "index": 1341,
         "start_sec": 4219.849,
         "end_sec": 4221.082,
         "text": "No, I'm not."
@@ -24805,7 +24794,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1343,
+        "index": 1342,
         "start_sec": 4221.084,
         "end_sec": 4223.051,
         "text": "Jeremy: You're not gonna give me..."
@@ -24865,7 +24854,7 @@
         "text": "No!!"
       },
       "screen": {
-        "index": 1344,
+        "index": 1343,
         "start_sec": 4221.084,
         "end_sec": 4223.051,
         "text": "oh!"
@@ -24881,7 +24870,7 @@
         "text": "Help!!!"
       },
       "screen": {
-        "index": 1345,
+        "index": 1344,
         "start_sec": 4223.053,
         "end_sec": 4224.919,
         "text": "Dean: Can I help?"
@@ -24892,7 +24881,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1346,
+        "index": 1345,
         "start_sec": 4223.053,
         "end_sec": 4224.919,
         "text": "Okay, that was my fault."
@@ -24903,7 +24892,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1347,
+        "index": 1346,
         "start_sec": 4228.491,
         "end_sec": 4231.693,
         "text": "You were one of my favorites."
@@ -24914,7 +24903,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1348,
+        "index": 1347,
         "start_sec": 4231.695,
         "end_sec": 4234.529,
         "text": "Jeremy: You hear that, Chris?"
@@ -24925,7 +24914,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1349,
+        "index": 1348,
         "start_sec": 4231.695,
         "end_sec": 4234.529,
         "text": "Huh?"
@@ -24936,7 +24925,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1350,
+        "index": 1349,
         "start_sec": 4234.531,
         "end_sec": 4236.564,
         "text": "One of her favorites."
@@ -24947,7 +24936,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1351,
+        "index": 1350,
         "start_sec": 4248.911,
         "end_sec": 4250.912,
         "text": "Woman: Flight 237..."
@@ -25018,7 +25007,7 @@
         "text": "It's Chris."
       },
       "screen": {
-        "index": 1352,
+        "index": 1351,
         "start_sec": 4260.522,
         "end_sec": 4262.123,
         "text": "Chris: Hey, it's Chris."
@@ -25034,7 +25023,7 @@
         "text": "I'm away from my phone or I just don't want to talk to you."
       },
       "screen": {
-        "index": 1353,
+        "index": 1352,
         "start_sec": 4262.125,
         "end_sec": 4266.327,
         "text": "I'm either away from the phone, or I just don't want to talk to you."
@@ -25045,7 +25034,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1354,
+        "index": 1353,
         "start_sec": 4262.125,
         "end_sec": 4266.327,
         "text": "Peace."
@@ -25056,7 +25045,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1355,
+        "index": 1354,
         "start_sec": 4272.768,
         "end_sec": 4274.202,
         "text": "Chris?"
@@ -25127,7 +25116,7 @@
         "text": "Hey, it's Chris."
       },
       "screen": {
-        "index": 1356,
+        "index": 1355,
         "start_sec": 4284.58,
         "end_sec": 4289.15,
         "text": "Hey, it's Chris."
@@ -25143,7 +25132,7 @@
         "text": "I'm away from my phone or I just don't want to talk"
       },
       "screen": {
-        "index": 1357,
+        "index": 1356,
         "start_sec": 4284.58,
         "end_sec": 4289.15,
         "text": "I'm either away from the phone, or I just don't want to talk to you."
@@ -25154,7 +25143,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1358,
+        "index": 1357,
         "start_sec": 4284.58,
         "end_sec": 4289.15,
         "text": "Peace."
@@ -25170,7 +25159,7 @@
         "text": "Yeah..."
       },
       "screen": {
-        "index": 1359,
+        "index": 1358,
         "start_sec": 4293.989,
         "end_sec": 4297.158,
         "text": "Yeah."
@@ -25186,7 +25175,7 @@
         "text": "me too."
       },
       "screen": {
-        "index": 1360,
+        "index": 1359,
         "start_sec": 4293.989,
         "end_sec": 4297.158,
         "text": "Me, too."
@@ -25197,7 +25186,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1361,
+        "index": 1360,
         "start_sec": 4297.16,
         "end_sec": 4298.493,
         "text": "Man: College fund."
@@ -25208,7 +25197,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1362,
+        "index": 1361,
         "start_sec": 4298.495,
         "end_sec": 4300.895,
         "text": "A mind is a terrible thing to waste."
@@ -25219,7 +25208,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1363,
+        "index": 1362,
         "start_sec": 4300.897,
         "end_sec": 4304.499,
         "text": "Woman: Millions of Americans feel the effects of aging."
@@ -25230,7 +25219,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1364,
+        "index": 1363,
         "start_sec": 4304.501,
         "end_sec": 4307.135,
         "text": "Every movement puts pressure on your joints."
@@ -25241,7 +25230,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1365,
+        "index": 1364,
         "start_sec": 4307.137,
         "end_sec": 4310.338,
         "text": "Over time, this wear and tear can lead to discomfort."
@@ -25257,7 +25246,7 @@
         "text": "Oh shit."
       },
       "screen": {
-        "index": 1366,
+        "index": 1365,
         "start_sec": 4340.936,
         "end_sec": 4342.837,
         "text": "Oh, shit."
@@ -25306,7 +25295,7 @@
         "text": "Oh shit."
       },
       "screen": {
-        "index": 1367,
+        "index": 1366,
         "start_sec": 4391.754,
         "end_sec": 4393.988,
         "text": "Oh, shit."
@@ -25317,7 +25306,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1368,
+        "index": 1367,
         "start_sec": 4420.917,
         "end_sec": 4427.622,
         "text": "Is there anything more beautiful than a sunrise?"
@@ -25328,7 +25317,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1369,
+        "index": 1368,
         "start_sec": 4429.291,
         "end_sec": 4430.725,
         "text": "Hi."
@@ -25339,7 +25328,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1370,
+        "index": 1369,
         "start_sec": 4430.727,
         "end_sec": 4437.031,
         "text": "I'm Roman armitage, and if you're watching this, you're probably wondering what's going on."
@@ -25350,7 +25339,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1371,
+        "index": 1370,
         "start_sec": 4437.033,
         "end_sec": 4439.434,
         "text": "Well, there's no need to worry."
@@ -25361,7 +25350,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1372,
+        "index": 1371,
         "start_sec": 4439.436,
         "end_sec": 4441.869,
         "text": "Let's take a walk."
@@ -25372,7 +25361,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1373,
+        "index": 1372,
         "start_sec": 4444.039,
         "end_sec": 4450.578,
         "text": "You have been chosen because of the physical advantages you've enjoyed your entire lifetime."
@@ -25383,7 +25372,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1374,
+        "index": 1373,
         "start_sec": 4450.58,
         "end_sec": 4457.084,
         "text": "With your natural gifts and our determination, we could both be part of something greater."
@@ -25394,7 +25383,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1375,
+        "index": 1374,
         "start_sec": 4457.086,
         "end_sec": 4459.02,
         "text": "Something perfect."
@@ -25405,7 +25394,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1376,
+        "index": 1375,
         "start_sec": 4462.057,
         "end_sec": 4465.827,
         "text": "The coagula procedure..."
@@ -25416,7 +25405,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1377,
+        "index": 1376,
         "start_sec": 4465.829,
         "end_sec": 4467.829,
         "text": "Is a man-made miracle."
@@ -25427,7 +25416,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1378,
+        "index": 1377,
         "start_sec": 4469.097,
         "end_sec": 4477.305,
         "text": "Our order has been developing it for many, many years, and it wasn't until recently it was perfected..."
@@ -25438,7 +25427,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1379,
+        "index": 1378,
         "start_sec": 4477.307,
         "end_sec": 4481.409,
         "text": "By my own flesh and blood."
@@ -25449,7 +25438,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1380,
+        "index": 1379,
         "start_sec": 4481.411,
         "end_sec": 4488.85,
         "text": "My family and I are honored to offer it as a service to members of our group."
@@ -25460,7 +25449,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1381,
+        "index": 1380,
         "start_sec": 4488.852,
         "end_sec": 4491.519,
         "text": "Don't waste your strength."
@@ -25471,7 +25460,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1382,
+        "index": 1381,
         "start_sec": 4488.852,
         "end_sec": 4491.519,
         "text": "Don't try to fight it."
@@ -25482,7 +25471,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1383,
+        "index": 1382,
         "start_sec": 4491.521,
         "end_sec": 4494.188,
         "text": "You can't stop the inevitable."
@@ -25493,7 +25482,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1384,
+        "index": 1383,
         "start_sec": 4494.19,
         "end_sec": 4496.357,
         "text": "And who knows?"
@@ -25504,7 +25493,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1385,
+        "index": 1384,
         "start_sec": 4496.359,
         "end_sec": 4500.661,
         "text": "Maybe one day you'll enjoy being members..."
@@ -25515,7 +25504,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1386,
+        "index": 1385,
         "start_sec": 4500.663,
         "end_sec": 4502.697,
         "text": "Of the family."
@@ -25526,7 +25515,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1387,
+        "index": 1386,
         "start_sec": 4505.3,
         "end_sec": 4508.703,
         "text": "Behold..."
@@ -25537,7 +25526,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1388,
+        "index": 1387,
         "start_sec": 4508.705,
         "end_sec": 4510.705,
         "text": "The coagula."
@@ -25586,7 +25575,7 @@
         "text": "The fuck?!?!!"
       },
       "screen": {
-        "index": 1389,
+        "index": 1388,
         "start_sec": 4523.118,
         "end_sec": 4525.186,
         "text": "What the fuck?"
@@ -25745,7 +25734,7 @@
         "text": "Hello Mr..."
       },
       "screen": {
-        "index": 1390,
+        "index": 1389,
         "start_sec": 4540.369,
         "end_sec": 4541.702,
         "text": "Hello, mister...?"
@@ -25761,7 +25750,7 @@
         "text": "Williams..."
       },
       "screen": {
-        "index": 1391,
+        "index": 1390,
         "start_sec": 4541.704,
         "end_sec": 4543.638,
         "text": "Uh, Williams."
@@ -25777,7 +25766,7 @@
         "text": "Rod Williams..."
       },
       "screen": {
-        "index": 1392,
+        "index": 1391,
         "start_sec": 4543.64,
         "end_sec": 4545.84,
         "text": "Rod Williams."
@@ -25788,7 +25777,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1393,
+        "index": 1392,
         "start_sec": 4543.64,
         "end_sec": 4545.84,
         "text": "Oh."
@@ -25804,7 +25793,7 @@
         "text": "From the TSA?"
       },
       "screen": {
-        "index": 1394,
+        "index": 1393,
         "start_sec": 4543.64,
         "end_sec": 4545.84,
         "text": "From the tsa?"
@@ -25820,7 +25809,7 @@
         "text": "Yes Ma'am."
       },
       "screen": {
-        "index": 1395,
+        "index": 1394,
         "start_sec": 4545.842,
         "end_sec": 4547.475,
         "text": "Yes, ma'am."
@@ -25831,7 +25820,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1396,
+        "index": 1395,
         "start_sec": 4547.477,
         "end_sec": 4550.978,
         "text": "Well..."
@@ -25847,7 +25836,7 @@
         "text": "You know that TSA issues should be brought to your authorizing officer, right?"
       },
       "screen": {
-        "index": 1397,
+        "index": 1396,
         "start_sec": 4547.477,
         "end_sec": 4550.978,
         "text": "you know all the tsa issues should be brought up"
@@ -25858,7 +25847,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1398,
+        "index": 1397,
         "start_sec": 4550.98,
         "end_sec": 4552.98,
         "text": "with the authorizing officer."
@@ -25874,7 +25863,7 @@
         "text": "It's not TSA business, ma'am."
       },
       "screen": {
-        "index": 1399,
+        "index": 1398,
         "start_sec": 4550.98,
         "end_sec": 4554.682,
         "text": "Yes, ma'am, but-but this is not tsa business."
@@ -25890,7 +25879,7 @@
         "text": "Please don't call me \"ma'am,\" or we're not gonna get along."
       },
       "screen": {
-        "index": 1400,
+        "index": 1399,
         "start_sec": 4554.684,
         "end_sec": 4556.417,
         "text": "Don't the hell call me \"ma'am.\""
@@ -25901,7 +25890,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1401,
+        "index": 1400,
         "start_sec": 4556.419,
         "end_sec": 4558.119,
         "text": "Otherwise, we're not gonna get along."
@@ -25917,7 +25906,7 @@
         "text": "How can I help you, Rod Williams from the TSA?"
       },
       "screen": {
-        "index": 1402,
+        "index": 1401,
         "start_sec": 4559.688,
         "end_sec": 4562.156,
         "text": "How can I help you, rod Williams from the tsa?"
@@ -25928,7 +25917,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1403,
+        "index": 1402,
         "start_sec": 4562.158,
         "end_sec": 4564.158,
         "text": "All right, here it is."
@@ -25939,7 +25928,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1404,
+        "index": 1403,
         "start_sec": 4562.158,
         "end_sec": 4564.158,
         "text": "Mm."
@@ -25955,7 +25944,7 @@
         "text": "Here it is: My boy Chris has been missing for two days."
       },
       "screen": {
-        "index": 1405,
+        "index": 1404,
         "start_sec": 4566.094,
         "end_sec": 4568.596,
         "text": "My boy Chris has been missing for two days."
@@ -25971,7 +25960,7 @@
         "text": "Your son is missing?"
       },
       "screen": {
-        "index": 1406,
+        "index": 1405,
         "start_sec": 4568.598,
         "end_sec": 4570.498,
         "text": "Your son is missing?"
@@ -25982,7 +25971,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1407,
+        "index": 1406,
         "start_sec": 4570.5,
         "end_sec": 4572.567,
         "text": "Oh, no, no, no, no."
@@ -25998,7 +25987,7 @@
         "text": "No, sorry, not my son, my boy."
       },
       "screen": {
-        "index": 1408,
+        "index": 1407,
         "start_sec": 4570.5,
         "end_sec": 4572.567,
         "text": "Not-not my son."
@@ -26014,7 +26003,7 @@
         "text": "He's my friend."
       },
       "screen": {
-        "index": 1409,
+        "index": 1408,
         "start_sec": 4572.569,
         "end_sec": 4574.101,
         "text": "My friend."
@@ -26030,7 +26019,7 @@
         "text": "He's 26."
       },
       "screen": {
-        "index": 1410,
+        "index": 1409,
         "start_sec": 4572.569,
         "end_sec": 4574.101,
         "text": "He 26."
@@ -26046,7 +26035,7 @@
         "text": "His name is Chris..."
       },
       "screen": {
-        "index": 1411,
+        "index": 1410,
         "start_sec": 4574.103,
         "end_sec": 4576.437,
         "text": "His name is, uh, Chris."
@@ -26062,7 +26051,7 @@
         "text": "Washington..."
       },
       "screen": {
-        "index": 1412,
+        "index": 1411,
         "start_sec": 4574.103,
         "end_sec": 4576.437,
         "text": "Chris Washington."
@@ -26078,7 +26067,7 @@
         "text": "He left town on Friday with his girlfriend Rose..."
       },
       "screen": {
-        "index": 1413,
+        "index": 1412,
         "start_sec": 4579.575,
         "end_sec": 4583.244,
         "text": "He left on Friday with his girlfriend, uh, rose armitage."
@@ -26105,7 +26094,7 @@
         "text": "She's white."
       },
       "screen": {
-        "index": 1414,
+        "index": 1413,
         "start_sec": 4584.947,
         "end_sec": 4586.147,
         "text": "She's white."
@@ -26187,7 +26176,7 @@
         "text": "Go on."
       },
       "screen": {
-        "index": 1415,
+        "index": 1414,
         "start_sec": 4588.45,
         "end_sec": 4590.952,
         "text": "All right, go on."
@@ -26203,7 +26192,7 @@
         "text": "Chris was set to come back home on Sunday."
       },
       "screen": {
-        "index": 1416,
+        "index": 1415,
         "start_sec": 4588.45,
         "end_sec": 4592.62,
         "text": "Look, Chris was supposed to come back on Sunday, right?"
@@ -26219,21 +26208,10 @@
         "text": "I was watching his dog Sid."
       },
       "screen": {
-        "index": 1417,
+        "index": 1416,
         "start_sec": 4592.622,
         "end_sec": 4595.122,
         "text": "And I've been watching his dog, sid."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1418,
-        "start_sec": 4592.622,
-        "end_sec": 4595.122,
-        "text": "-"
       }
     },
     {
@@ -26246,7 +26224,7 @@
         "text": "That's Sid."
       },
       "screen": {
-        "index": 1419,
+        "index": 1417,
         "start_sec": 4596.358,
         "end_sec": 4598.292,
         "text": "That's sid."
@@ -26273,7 +26251,7 @@
         "text": "Cute right?"
       },
       "screen": {
-        "index": 1420,
+        "index": 1418,
         "start_sec": 4596.358,
         "end_sec": 4598.292,
         "text": "Cute, right?"
@@ -26300,7 +26278,7 @@
         "text": "Chris sent me this which he took at the girlfriend's parents house."
       },
       "screen": {
-        "index": 1421,
+        "index": 1419,
         "start_sec": 4598.294,
         "end_sec": 4602.53,
         "text": "So, Chris sent this to me from his girlfriend's parents' house."
@@ -26311,7 +26289,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1422,
+        "index": 1420,
         "start_sec": 4602.532,
         "end_sec": 4604.532,
         "text": "See?"
@@ -26327,7 +26305,7 @@
         "text": "That's Andre Hayworth, a guy we knew from back in the day."
       },
       "screen": {
-        "index": 1423,
+        "index": 1421,
         "start_sec": 4602.532,
         "end_sec": 4604.532,
         "text": "That's Andre Hayworth."
@@ -26338,7 +26316,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1424,
+        "index": 1422,
         "start_sec": 4604.534,
         "end_sec": 4606.968,
         "text": "Okay?"
@@ -26349,7 +26327,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1425,
+        "index": 1423,
         "start_sec": 4604.534,
         "end_sec": 4606.968,
         "text": "Somebody we knew from back in the day."
@@ -26365,7 +26343,7 @@
         "text": "Come to find out he went missing 6 months ago in an affluent suburb upstate."
       },
       "screen": {
-        "index": 1426,
+        "index": 1424,
         "start_sec": 4606.97,
         "end_sec": 4611.038,
         "text": "Apparently, he's been missing for six months in some affluent suburb."
@@ -26381,7 +26359,7 @@
         "text": "Don't look too missing to me."
       },
       "screen": {
-        "index": 1427,
+        "index": 1425,
         "start_sec": 4611.04,
         "end_sec": 4613.474,
         "text": "Well, he don't look so missing to me."
@@ -26392,7 +26370,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1428,
+        "index": 1426,
         "start_sec": 4613.476,
         "end_sec": 4615.242,
         "text": "That's 'cause we found him."
@@ -26403,7 +26381,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1429,
+        "index": 1427,
         "start_sec": 4613.476,
         "end_sec": 4615.242,
         "text": "Right?"
@@ -26430,7 +26408,7 @@
         "text": "We found him and now, according to Chris, he's gay with a different personality."
       },
       "screen": {
-        "index": 1430,
+        "index": 1428,
         "start_sec": 4615.244,
         "end_sec": 4617.244,
         "text": "But Chris say he's actin' real different."
@@ -26441,7 +26419,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1431,
+        "index": 1429,
         "start_sec": 4617.246,
         "end_sec": 4619.914,
         "text": "Different how?"
@@ -26452,7 +26430,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1432,
+        "index": 1430,
         "start_sec": 4617.246,
         "end_sec": 4619.914,
         "text": "This dude is from Brooklyn."
@@ -26463,7 +26441,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1433,
+        "index": 1431,
         "start_sec": 4619.916,
         "end_sec": 4622.149,
         "text": "Huh?"
@@ -26490,7 +26468,7 @@
         "text": "But he didn't used to be."
       },
       "screen": {
-        "index": 1434,
+        "index": 1432,
         "start_sec": 4619.916,
         "end_sec": 4622.149,
         "text": "He didn't dress like this."
@@ -26501,7 +26479,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1435,
+        "index": 1433,
         "start_sec": 4622.151,
         "end_sec": 4624.418,
         "text": "I didn't used to dress like this, so..."
@@ -26512,7 +26490,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1436,
+        "index": 1434,
         "start_sec": 4624.42,
         "end_sec": 4627.121,
         "text": "Plus, he's married to a white woman twice his age."
@@ -26523,7 +26501,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1437,
+        "index": 1435,
         "start_sec": 4627.123,
         "end_sec": 4629.457,
         "text": "And that would explain the clothes."
@@ -26534,7 +26512,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1438,
+        "index": 1436,
         "start_sec": 4627.123,
         "end_sec": 4629.457,
         "text": "All right."
@@ -26545,7 +26523,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1439,
+        "index": 1437,
         "start_sec": 4631.094,
         "end_sec": 4634.261,
         "text": "Oh, lord."
@@ -26556,7 +26534,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1440,
+        "index": 1438,
         "start_sec": 4631.094,
         "end_sec": 4634.261,
         "text": "Rod Williams, tsa."
@@ -26567,7 +26545,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1441,
+        "index": 1439,
         "start_sec": 4631.094,
         "end_sec": 4637.798,
         "text": "O-okay, I know, I know, I know, I know."
@@ -26578,7 +26556,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1442,
+        "index": 1440,
         "start_sec": 4631.094,
         "end_sec": 4637.798,
         "text": "Okay, but I'm trying to work towards this."
@@ -26605,7 +26583,7 @@
         "text": "I know what I'm about to say is gonna sound crazy."
       },
       "screen": {
-        "index": 1443,
+        "index": 1441,
         "start_sec": 4637.8,
         "end_sec": 4640.267,
         "text": "Look, what I'm about to tell you gonna sound crazy."
@@ -26616,7 +26594,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1444,
+        "index": 1442,
         "start_sec": 4640.269,
         "end_sec": 4642.603,
         "text": "You ready?"
@@ -26627,7 +26605,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1445,
+        "index": 1443,
         "start_sec": 4640.269,
         "end_sec": 4642.603,
         "text": "All right."
@@ -26643,7 +26621,7 @@
         "text": "Try me."
       },
       "screen": {
-        "index": 1446,
+        "index": 1444,
         "start_sec": 4642.605,
         "end_sec": 4644.238,
         "text": "Try me."
@@ -26670,7 +26648,7 @@
         "text": "I think this family is abducting black people and brainwashing them to work for them as sex slaves and shit..."
       },
       "screen": {
-        "index": 1447,
+        "index": 1445,
         "start_sec": 4644.24,
         "end_sec": 4651.012,
         "text": "I believe they've been abducting black people, brainwashing them, making them work for them as sex slaves and shit."
@@ -26681,7 +26659,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1448,
+        "index": 1446,
         "start_sec": 4651.014,
         "end_sec": 4652.747,
         "text": "Ooh."
@@ -26692,7 +26670,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1449,
+        "index": 1447,
         "start_sec": 4651.014,
         "end_sec": 4652.747,
         "text": "Sorry about the \"shit.\""
@@ -26708,7 +26686,7 @@
         "text": "Sorry."
       },
       "screen": {
-        "index": 1450,
+        "index": 1448,
         "start_sec": 4652.749,
         "end_sec": 4654.515,
         "text": "Sorry."
@@ -26746,7 +26724,7 @@
         "text": "Hold on one second."
       },
       "screen": {
-        "index": 1451,
+        "index": 1449,
         "start_sec": 4660.856,
         "end_sec": 4662.59,
         "text": "Hold on a second."
@@ -26757,7 +26735,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1452,
+        "index": 1450,
         "start_sec": 4662.592,
         "end_sec": 4665.693,
         "text": "Then he sent me some weird picture, and I'm like, \"oh, man, that's Andre Hayworth.\""
@@ -26768,7 +26746,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1453,
+        "index": 1451,
         "start_sec": 4665.695,
         "end_sec": 4667.261,
         "text": "This dude been missing for six months, right?"
@@ -26779,7 +26757,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1454,
+        "index": 1452,
         "start_sec": 4667.263,
         "end_sec": 4672.266,
         "text": "So I do all my research, you know, 'cause as a tsa agent, you know, you guys are detectives, I got the same training, you know?"
@@ -26790,7 +26768,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1455,
+        "index": 1453,
         "start_sec": 4672.268,
         "end_sec": 4675.936,
         "text": "We might know more than y'all sometimes, you know, 'cause we dealin' with some terrorist shit, so..."
@@ -26801,7 +26779,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1456,
+        "index": 1454,
         "start_sec": 4675.938,
         "end_sec": 4677.371,
         "text": "But that-that's a totally different story."
@@ -26812,7 +26790,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1457,
+        "index": 1455,
         "start_sec": 4677.373,
         "end_sec": 4683.511,
         "text": "So look, I go do my-my-my detective work, right, and I start putting pieces together, and see, this is what I came up with."
@@ -26823,7 +26801,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1458,
+        "index": 1456,
         "start_sec": 4683.513,
         "end_sec": 4688.215,
         "text": "They're probably abducting black people, brainwashing them and making them slaves..."
@@ -26834,7 +26812,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1459,
+        "index": 1457,
         "start_sec": 4688.217,
         "end_sec": 4691.952,
         "text": "Or sex slaves, not just regular slaves, but sex slaves or shit."
@@ -26845,7 +26823,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1460,
+        "index": 1458,
         "start_sec": 4691.954,
         "end_sec": 4694.522,
         "text": "See, I don't know if it's the hypnosis..."
@@ -26856,7 +26834,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1461,
+        "index": 1459,
         "start_sec": 4694.524,
         "end_sec": 4697.124,
         "text": "That's making them slaves or whatnot..."
@@ -26894,7 +26872,7 @@
         "text": "...See, I don't know if the hypnosis makes you a slave or if just turns you gay or what, but they already got two brothers that we know of, and who knows how many more there could be."
       },
       "screen": {
-        "index": 1462,
+        "index": 1460,
         "start_sec": 4697.126,
         "end_sec": 4703.798,
         "text": "But all I know is, they already got two brothers we know, and there could be a whole bunch of brothers they got already."
@@ -26905,7 +26883,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1463,
+        "index": 1461,
         "start_sec": 4703.8,
         "end_sec": 4705.433,
         "text": "What's the next move?"
@@ -26921,7 +26899,7 @@
         "text": "So, I don't want none of you sayin' I don't do nothin' for you..."
       },
       "screen": {
-        "index": 1464,
+        "index": 1462,
         "start_sec": 4716.479,
         "end_sec": 4719.714,
         "text": "And don't ever, ever say that I don't do nothing for you."
@@ -26937,7 +26915,7 @@
         "text": "White girls'll get ya every time!"
       },
       "screen": {
-        "index": 1465,
+        "index": 1463,
         "start_sec": 4723.919,
         "end_sec": 4727.621,
         "text": "Oh, white girls, oh, they get you every time."
@@ -26948,7 +26926,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1466,
+        "index": 1464,
         "start_sec": 4733.495,
         "end_sec": 4735.329,
         "text": "Magic ain't real."
@@ -26959,7 +26937,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1467,
+        "index": 1465,
         "start_sec": 4736.398,
         "end_sec": 4738.599,
         "text": "None of this shit makes sense."
@@ -27063,7 +27041,7 @@
         "text": "Hello?"
       },
       "screen": {
-        "index": 1468,
+        "index": 1466,
         "start_sec": 4752.38,
         "end_sec": 4754.582,
         "text": "Rose: Hello?"
@@ -27079,7 +27057,7 @@
         "text": "Chris?"
       },
       "screen": {
-        "index": 1469,
+        "index": 1467,
         "start_sec": 4754.584,
         "end_sec": 4756.884,
         "text": "Chris?"
@@ -27095,7 +27073,7 @@
         "text": "Yo."
       },
       "screen": {
-        "index": 1470,
+        "index": 1468,
         "start_sec": 4754.584,
         "end_sec": 4756.884,
         "text": "Yo, um..."
@@ -27111,7 +27089,7 @@
         "text": "Um, Rose?"
       },
       "screen": {
-        "index": 1471,
+        "index": 1469,
         "start_sec": 4756.886,
         "end_sec": 4759.72,
         "text": "H-hey, what up, rose?"
@@ -27122,7 +27100,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1472,
+        "index": 1470,
         "start_sec": 4756.886,
         "end_sec": 4759.72,
         "text": "It's, um..."
@@ -27138,7 +27116,7 @@
         "text": "It's Rod."
       },
       "screen": {
-        "index": 1473,
+        "index": 1471,
         "start_sec": 4759.722,
         "end_sec": 4762.256,
         "text": "It's-it's me, rod."
@@ -27154,7 +27132,7 @@
         "text": "Hi."
       },
       "screen": {
-        "index": 1474,
+        "index": 1472,
         "start_sec": 4759.722,
         "end_sec": 4762.256,
         "text": "Hi."
@@ -27170,7 +27148,7 @@
         "text": "Where's Chris?"
       },
       "screen": {
-        "index": 1475,
+        "index": 1473,
         "start_sec": 4763.258,
         "end_sec": 4764.992,
         "text": "Where's Chris?"
@@ -27181,7 +27159,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1476,
+        "index": 1474,
         "start_sec": 4766.061,
         "end_sec": 4768.763,
         "text": "He..."
@@ -27197,7 +27175,7 @@
         "text": "He left like two days ago."
       },
       "screen": {
-        "index": 1477,
+        "index": 1475,
         "start_sec": 4766.061,
         "end_sec": 4768.763,
         "text": "left two days ago."
@@ -27213,7 +27191,7 @@
         "text": "He left?"
       },
       "screen": {
-        "index": 1478,
+        "index": 1476,
         "start_sec": 4768.765,
         "end_sec": 4770.064,
         "text": "He left?"
@@ -27224,7 +27202,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1479,
+        "index": 1477,
         "start_sec": 4770.066,
         "end_sec": 4774.635,
         "text": "Yeah."
@@ -27251,7 +27229,7 @@
         "text": "He got all paranoid and flipped out; He took a cab home."
       },
       "screen": {
-        "index": 1480,
+        "index": 1478,
         "start_sec": 4770.066,
         "end_sec": 4774.635,
         "text": "He-he got all paranoid, and then he freaked out on me."
@@ -27267,7 +27245,7 @@
         "text": "He forgot his phone."
       },
       "screen": {
-        "index": 1481,
+        "index": 1479,
         "start_sec": 4774.637,
         "end_sec": 4778.873,
         "text": "And then he just got in a cab and left his phone."
@@ -27283,7 +27261,7 @@
         "text": "Wait..."
       },
       "screen": {
-        "index": 1482,
+        "index": 1480,
         "start_sec": 4778.875,
         "end_sec": 4781.108,
         "text": "Wait."
@@ -27299,7 +27277,7 @@
         "text": "You haven't seen him?"
       },
       "screen": {
-        "index": 1483,
+        "index": 1481,
         "start_sec": 4778.875,
         "end_sec": 4781.108,
         "text": "You haven't seen him?"
@@ -27326,7 +27304,7 @@
         "text": "He never made it back here."
       },
       "screen": {
-        "index": 1484,
+        "index": 1482,
         "start_sec": 4781.11,
         "end_sec": 4783.043,
         "text": "No, he never came back here."
@@ -27342,7 +27320,7 @@
         "text": "Oh my God."
       },
       "screen": {
-        "index": 1485,
+        "index": 1483,
         "start_sec": 4783.045,
         "end_sec": 4785.646,
         "text": "Oh, my god."
@@ -27358,7 +27336,7 @@
         "text": "I've been calling."
       },
       "screen": {
-        "index": 1486,
+        "index": 1484,
         "start_sec": 4785.648,
         "end_sec": 4788.482,
         "text": "Look, look, man, I been calling his phone a bunch of times."
@@ -27374,7 +27352,7 @@
         "text": "I went to the police and everything."
       },
       "screen": {
-        "index": 1487,
+        "index": 1485,
         "start_sec": 4788.484,
         "end_sec": 4790.484,
         "text": "M-matter of fact, I went to the police."
@@ -27401,7 +27379,7 @@
         "text": "What did you say?"
       },
       "screen": {
-        "index": 1488,
+        "index": 1486,
         "start_sec": 4791.62,
         "end_sec": 4793.32,
         "text": "What did you say?"
@@ -27417,7 +27395,7 @@
         "text": "I told them he was missing."
       },
       "screen": {
-        "index": 1489,
+        "index": 1487,
         "start_sec": 4793.322,
         "end_sec": 4794.922,
         "text": "I just said he was missing."
@@ -27428,7 +27406,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1490,
+        "index": 1488,
         "start_sec": 4794.924,
         "end_sec": 4797.491,
         "text": "Oh, g-good."
@@ -27444,7 +27422,7 @@
         "text": "Uh huh..."
       },
       "screen": {
-        "index": 1491,
+        "index": 1489,
         "start_sec": 4794.924,
         "end_sec": 4797.491,
         "text": "You, uh..."
@@ -27455,7 +27433,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1492,
+        "index": 1490,
         "start_sec": 4798.794,
         "end_sec": 4800.027,
         "text": "Let me ask you something."
@@ -27482,7 +27460,7 @@
         "text": "What cab company did he use?"
       },
       "screen": {
-        "index": 1493,
+        "index": 1491,
         "start_sec": 4801.463,
         "end_sec": 4803.297,
         "text": "What cab company did he, uh..."
@@ -27493,7 +27471,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1494,
+        "index": 1492,
         "start_sec": 4803.299,
         "end_sec": 4805.166,
         "text": "Did he use to leave?"
@@ -27504,7 +27482,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1495,
+        "index": 1493,
         "start_sec": 4805.168,
         "end_sec": 4807.101,
         "text": "Oh, gosh, I..."
@@ -27520,7 +27498,7 @@
         "text": "I don't know."
       },
       "screen": {
-        "index": 1496,
+        "index": 1494,
         "start_sec": 4807.103,
         "end_sec": 4809.77,
         "text": "I don't know."
@@ -27531,7 +27509,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1497,
+        "index": 1495,
         "start_sec": 4807.103,
         "end_sec": 4809.77,
         "text": "I guess, uh, maybe, uh..."
@@ -27547,7 +27525,7 @@
         "text": "A local one I'm guessing."
       },
       "screen": {
-        "index": 1498,
+        "index": 1496,
         "start_sec": 4809.772,
         "end_sec": 4813.941,
         "text": "A local one, or I guess he-he could have called an uber."
@@ -27574,7 +27552,7 @@
         "text": "Wait, I'm so confused..."
       },
       "screen": {
-        "index": 1499,
+        "index": 1497,
         "start_sec": 4813.943,
         "end_sec": 4816.644,
         "text": "Um, wait, I am so confused."
@@ -27585,7 +27563,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1500,
+        "index": 1498,
         "start_sec": 4816.646,
         "end_sec": 4818.579,
         "text": "Oh."
@@ -27596,7 +27574,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1501,
+        "index": 1499,
         "start_sec": 4816.646,
         "end_sec": 4818.579,
         "text": "You're confu...?"
@@ -27607,7 +27585,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1502,
+        "index": 1500,
         "start_sec": 4818.581,
         "end_sec": 4820.181,
         "text": "Oh, sh..."
@@ -27618,7 +27596,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1503,
+        "index": 1501,
         "start_sec": 4818.581,
         "end_sec": 4820.181,
         "text": "okay."
@@ -27629,7 +27607,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1504,
+        "index": 1502,
         "start_sec": 4818.581,
         "end_sec": 4820.181,
         "text": "Confu...?"
@@ -27640,7 +27618,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1505,
+        "index": 1503,
         "start_sec": 4820.183,
         "end_sec": 4821.649,
         "text": "You know something?"
@@ -27651,7 +27629,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1506,
+        "index": 1504,
         "start_sec": 4820.183,
         "end_sec": 4821.649,
         "text": "Me, too."
@@ -27667,7 +27645,7 @@
         "text": "Hold on a second."
       },
       "screen": {
-        "index": 1507,
+        "index": 1505,
         "start_sec": 4821.651,
         "end_sec": 4823.484,
         "text": "Hold..."
@@ -27678,7 +27656,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1508,
+        "index": 1506,
         "start_sec": 4821.651,
         "end_sec": 4823.484,
         "text": "could you hold on one second?"
@@ -27689,7 +27667,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1509,
+        "index": 1507,
         "start_sec": 4823.486,
         "end_sec": 4825.486,
         "text": "Okay."
@@ -27700,7 +27678,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1510,
+        "index": 1508,
         "start_sec": 4823.486,
         "end_sec": 4825.486,
         "text": "Okay, hold on."
@@ -27711,7 +27689,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1511,
+        "index": 1509,
         "start_sec": 4826.655,
         "end_sec": 4828.455,
         "text": "You lyin' bitch."
@@ -27722,7 +27700,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1512,
+        "index": 1510,
         "start_sec": 4828.457,
         "end_sec": 4830.991,
         "text": "She is lyin' like a motherf..."
@@ -27733,7 +27711,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1513,
+        "index": 1511,
         "start_sec": 4828.457,
         "end_sec": 4830.991,
         "text": "I know that..."
@@ -27744,7 +27722,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1514,
+        "index": 1512,
         "start_sec": 4830.993,
         "end_sec": 4833.294,
         "text": "Ooh, that tsa shit tingles."
@@ -27755,7 +27733,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1515,
+        "index": 1513,
         "start_sec": 4833.296,
         "end_sec": 4834.728,
         "text": "This motherfucker's lying."
@@ -27766,7 +27744,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1516,
+        "index": 1514,
         "start_sec": 4836.531,
         "end_sec": 4838.933,
         "text": "Okay, I got you."
@@ -27777,7 +27755,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1517,
+        "index": 1515,
         "start_sec": 4836.531,
         "end_sec": 4838.933,
         "text": "I'm gonna record your ass."
@@ -27788,7 +27766,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1518,
+        "index": 1516,
         "start_sec": 4838.935,
         "end_sec": 4841.101,
         "text": "I'm gonna record the shit out of you."
@@ -27799,7 +27777,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1519,
+        "index": 1517,
         "start_sec": 4841.103,
         "end_sec": 4843.671,
         "text": "You talk too goddamn much."
@@ -27810,7 +27788,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1520,
+        "index": 1518,
         "start_sec": 4841.103,
         "end_sec": 4843.671,
         "text": "You gonna say something."
@@ -27821,7 +27799,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1521,
+        "index": 1519,
         "start_sec": 4843.673,
         "end_sec": 4846.373,
         "text": "Uh, record."
@@ -27832,7 +27810,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1522,
+        "index": 1520,
         "start_sec": 4846.375,
         "end_sec": 4848.008,
         "text": "Speaker."
@@ -27843,7 +27821,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1523,
+        "index": 1521,
         "start_sec": 4848.01,
         "end_sec": 4850.01,
         "text": "Un-mute."
@@ -27854,7 +27832,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1524,
+        "index": 1522,
         "start_sec": 4850.012,
         "end_sec": 4852.112,
         "text": "Uh, rose?"
@@ -27865,7 +27843,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1525,
+        "index": 1523,
         "start_sec": 4852.114,
         "end_sec": 4854.114,
         "text": "Mm-hmm?"
@@ -27876,7 +27854,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1526,
+        "index": 1524,
         "start_sec": 4852.114,
         "end_sec": 4854.114,
         "text": "Um..."
@@ -27892,7 +27870,7 @@
         "text": "So, last time Chris and I talked, he told me your mom hypnotized him?"
       },
       "screen": {
-        "index": 1527,
+        "index": 1525,
         "start_sec": 4854.116,
         "end_sec": 4858.018,
         "text": "So, last time I talked to Chris, he told me your mama hypnotized him."
@@ -27908,7 +27886,7 @@
         "text": "Rod, just stop."
       },
       "screen": {
-        "index": 1528,
+        "index": 1526,
         "start_sec": 4859.054,
         "end_sec": 4861.822,
         "text": "Rod, just stop."
@@ -27924,7 +27902,7 @@
         "text": "Huh?"
       },
       "screen": {
-        "index": 1529,
+        "index": 1527,
         "start_sec": 4861.824,
         "end_sec": 4863.424,
         "text": "Rod: Huh?"
@@ -27940,7 +27918,7 @@
         "text": "I know why you're calling."
       },
       "screen": {
-        "index": 1530,
+        "index": 1528,
         "start_sec": 4865.694,
         "end_sec": 4867.795,
         "text": "I know why you're calling."
@@ -27956,7 +27934,7 @@
         "text": "Why is that?"
       },
       "screen": {
-        "index": 1531,
+        "index": 1529,
         "start_sec": 4867.797,
         "end_sec": 4869.363,
         "text": "Why is that?"
@@ -27983,7 +27961,7 @@
         "text": "I mean, it's kind of obvious."
       },
       "screen": {
-        "index": 1532,
+        "index": 1530,
         "start_sec": 4870.967,
         "end_sec": 4873.868,
         "text": "It's kind of obvious, don't you think?"
@@ -27999,7 +27977,7 @@
         "text": "What?"
       },
       "screen": {
-        "index": 1533,
+        "index": 1531,
         "start_sec": 4873.87,
         "end_sec": 4875.469,
         "text": "What?"
@@ -28015,7 +27993,7 @@
         "text": "That there's something between us."
       },
       "screen": {
-        "index": 1534,
+        "index": 1532,
         "start_sec": 4875.471,
         "end_sec": 4877.972,
         "text": "That there's something between us."
@@ -28031,7 +28009,7 @@
         "text": "No."
       },
       "screen": {
-        "index": 1535,
+        "index": 1533,
         "start_sec": 4877.974,
         "end_sec": 4880.708,
         "text": "No."
@@ -28042,7 +28020,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1536,
+        "index": 1534,
         "start_sec": 4877.974,
         "end_sec": 4880.708,
         "text": "What you talkin' about, girl?"
@@ -28058,7 +28036,7 @@
         "text": "I'm calling about Chris."
       },
       "screen": {
-        "index": 1537,
+        "index": 1535,
         "start_sec": 4877.974,
         "end_sec": 4880.708,
         "text": "I called you about Chris."
@@ -28085,7 +28063,7 @@
         "text": "I remember you looking at me."
       },
       "screen": {
-        "index": 1538,
+        "index": 1536,
         "start_sec": 4880.71,
         "end_sec": 4884.678,
         "text": "No, rod, whenever we'd go out, I remember you looking at me."
@@ -28096,7 +28074,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1539,
+        "index": 1537,
         "start_sec": 4884.68,
         "end_sec": 4886.847,
         "text": "What the fuck you...!"
@@ -28112,7 +28090,7 @@
         "text": "That's my best friend."
       },
       "screen": {
-        "index": 1540,
+        "index": 1538,
         "start_sec": 4884.68,
         "end_sec": 4886.847,
         "text": "No, Chris is my best friend!"
@@ -28128,7 +28106,7 @@
         "text": "If you did"
       },
       "screen": {
-        "index": 1541,
+        "index": 1539,
         "start_sec": 4886.849,
         "end_sec": 4888.249,
         "text": "Hey, look, if you did something to him..."
@@ -28144,7 +28122,7 @@
         "text": "I know you think about fucking me, Rod."
       },
       "screen": {
-        "index": 1542,
+        "index": 1540,
         "start_sec": 4888.251,
         "end_sec": 4890.584,
         "text": "I know you think about fucking me, rod."
@@ -28155,7 +28133,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1543,
+        "index": 1541,
         "start_sec": 4890.586,
         "end_sec": 4892.186,
         "text": "Ain't nobody thought about fucking you!"
@@ -28166,7 +28144,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1544,
+        "index": 1542,
         "start_sec": 4892.188,
         "end_sec": 4894.255,
         "text": "Why would you say some stupid shit?"
@@ -28177,7 +28155,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1545,
+        "index": 1543,
         "start_sec": 4892.188,
         "end_sec": 4894.255,
         "text": "What the..."
@@ -28204,7 +28182,7 @@
         "text": "You crazy..."
       },
       "screen": {
-        "index": 1546,
+        "index": 1544,
         "start_sec": 4894.257,
         "end_sec": 4895.99,
         "text": "You ass!"
@@ -28215,7 +28193,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1547,
+        "index": 1545,
         "start_sec": 4894.257,
         "end_sec": 4895.99,
         "text": "Fuck you!"
@@ -28226,7 +28204,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1548,
+        "index": 1546,
         "start_sec": 4894.257,
         "end_sec": 4895.99,
         "text": "I didn't want to..."
@@ -28237,7 +28215,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1549,
+        "index": 1547,
         "start_sec": 4895.992,
         "end_sec": 4898.058,
         "text": "Fuck you!"
@@ -28248,7 +28226,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1550,
+        "index": 1548,
         "start_sec": 4895.992,
         "end_sec": 4898.058,
         "text": "Bye!"
@@ -28259,7 +28237,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1551,
+        "index": 1549,
         "start_sec": 4898.06,
         "end_sec": 4900.16,
         "text": "Oh, shit!"
@@ -28270,7 +28248,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1552,
+        "index": 1550,
         "start_sec": 4900.162,
         "end_sec": 4902.329,
         "text": "God, she's so..."
@@ -28281,7 +28259,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1553,
+        "index": 1551,
         "start_sec": 4900.162,
         "end_sec": 4902.329,
         "text": "She's a fuckin'..."
@@ -28292,7 +28270,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1554,
+        "index": 1552,
         "start_sec": 4902.331,
         "end_sec": 4904.465,
         "text": "She's a..."
@@ -28303,7 +28281,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1555,
+        "index": 1553,
         "start_sec": 4902.331,
         "end_sec": 4904.465,
         "text": "Aw, she's a genius."
@@ -28314,7 +28292,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1556,
+        "index": 1554,
         "start_sec": 4940.135,
         "end_sec": 4942.937,
         "text": "Wait, wait, wait, wait, wait, wait, wait, wait, wait, wait."
@@ -28407,7 +28385,7 @@
         "text": "Hello Chris."
       },
       "screen": {
-        "index": 1557,
+        "index": 1555,
         "start_sec": 4945.206,
         "end_sec": 4946.874,
         "text": "Hey, Chris."
@@ -28423,7 +28401,7 @@
         "text": "How's it going...?"
       },
       "screen": {
-        "index": 1558,
+        "index": 1556,
         "start_sec": 4946.876,
         "end_sec": 4950.21,
         "text": "How's it going, buddy?"
@@ -28439,7 +28417,7 @@
         "text": "You can answer."
       },
       "screen": {
-        "index": 1559,
+        "index": 1557,
         "start_sec": 4950.212,
         "end_sec": 4953.213,
         "text": "You can answer..."
@@ -28455,7 +28433,7 @@
         "text": "There's an intercom in the room; I can hear you."
       },
       "screen": {
-        "index": 1560,
+        "index": 1558,
         "start_sec": 4950.212,
         "end_sec": 4953.213,
         "text": "there's an intercom in the room."
@@ -28466,7 +28444,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1561,
+        "index": 1559,
         "start_sec": 4954.916,
         "end_sec": 4956.583,
         "text": "Wh-wh-where's..."
@@ -28570,7 +28548,7 @@
         "text": "Where's Rose?"
       },
       "screen": {
-        "index": 1562,
+        "index": 1560,
         "start_sec": 4954.916,
         "end_sec": 4956.583,
         "text": "where's rose?"
@@ -28597,7 +28575,7 @@
         "text": "Hot voice anyway, you dirty dog."
       },
       "screen": {
-        "index": 1563,
+        "index": 1561,
         "start_sec": 4956.585,
         "end_sec": 4959.72,
         "text": "Oh, you dirty dog."
@@ -28613,7 +28591,7 @@
         "text": "You're one of the lucky one's."
       },
       "screen": {
-        "index": 1564,
+        "index": 1562,
         "start_sec": 4959.722,
         "end_sec": 4962.723,
         "text": "Now, you're one of the lucky ones, trust me."
@@ -28629,7 +28607,7 @@
         "text": "The son Jeremy's wrangling method sounds way less pleasant."
       },
       "screen": {
-        "index": 1565,
+        "index": 1563,
         "start_sec": 4962.725,
         "end_sec": 4966.393,
         "text": "Jeremy's wrangling method sounds way less pleasant."
@@ -28640,7 +28618,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1566,
+        "index": 1564,
         "start_sec": 4966.395,
         "end_sec": 4972.8,
         "text": "I'm supposed to answer any, uh, outstanding questions, uh, concerns you may have so far."
@@ -28651,7 +28629,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1567,
+        "index": 1565,
         "start_sec": 4972.802,
         "end_sec": 4980.174,
         "text": "Apparently, our common understanding of the process has a positive impact on the success rate of the procedure."
@@ -28722,7 +28700,7 @@
         "text": "Oh right."
       },
       "screen": {
-        "index": 1568,
+        "index": 1566,
         "start_sec": 4984.146,
         "end_sec": 4986.947,
         "text": "You could give a shit, right?"
@@ -28738,7 +28716,7 @@
         "text": "Okay, let me back up and give you the cliff notes."
       },
       "screen": {
-        "index": 1569,
+        "index": 1567,
         "start_sec": 4984.146,
         "end_sec": 4986.947,
         "text": "Okay."
@@ -28749,7 +28727,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1570,
+        "index": 1568,
         "start_sec": 4986.949,
         "end_sec": 4990.117,
         "text": "Just let-let me just..."
@@ -28760,7 +28738,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1571,
+        "index": 1569,
         "start_sec": 4986.949,
         "end_sec": 4990.117,
         "text": "Tell you what it is."
@@ -28771,7 +28749,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1572,
+        "index": 1570,
         "start_sec": 4990.119,
         "end_sec": 4994.154,
         "text": "Phase one was the..."
@@ -28842,7 +28820,7 @@
         "text": "You hypnotize me?"
       },
       "screen": {
-        "index": 1573,
+        "index": 1571,
         "start_sec": 4990.119,
         "end_sec": 4994.154,
         "text": "Hypnotism."
@@ -28853,7 +28831,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1574,
+        "index": 1572,
         "start_sec": 4994.156,
         "end_sec": 4996.357,
         "text": "That's how they sedate you."
@@ -28864,7 +28842,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1575,
+        "index": 1573,
         "start_sec": 4996.359,
         "end_sec": 4998.492,
         "text": "Phase two is..."
@@ -28902,7 +28880,7 @@
         "text": "This is some crazy racist shit."
       },
       "screen": {
-        "index": 1576,
+        "index": 1574,
         "start_sec": 4996.359,
         "end_sec": 4998.492,
         "text": "is this."
@@ -28913,7 +28891,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1577,
+        "index": 1575,
         "start_sec": 4998.494,
         "end_sec": 4999.994,
         "text": "Mental preparation."
@@ -29017,7 +28995,7 @@
         "text": "Oh, that and to prepare you psychologically..."
       },
       "screen": {
-        "index": 1578,
+        "index": 1576,
         "start_sec": 4999.996,
         "end_sec": 5002.329,
         "text": "It's basically psychological pre-op."
@@ -29028,7 +29006,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1579,
+        "index": 1577,
         "start_sec": 5004.265,
         "end_sec": 5005.799,
         "text": "Pre-op?"
@@ -29055,7 +29033,7 @@
         "text": "For the procedure."
       },
       "screen": {
-        "index": 1580,
+        "index": 1578,
         "start_sec": 5005.801,
         "end_sec": 5007.401,
         "text": "For phase three."
@@ -29104,7 +29082,7 @@
         "text": "Brain transplantation."
       },
       "screen": {
-        "index": 1581,
+        "index": 1579,
         "start_sec": 5008.67,
         "end_sec": 5010.838,
         "text": "The transplantation."
@@ -29115,7 +29093,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1582,
+        "index": 1580,
         "start_sec": 5013.308,
         "end_sec": 5015.342,
         "text": "Well, partial, actually."
@@ -29230,7 +29208,7 @@
         "text": "That's the piece of your brain that's all rooted in the nervous system."
       },
       "screen": {
-        "index": 1583,
+        "index": 1581,
         "start_sec": 5015.344,
         "end_sec": 5021.882,
         "text": "The piece of your brain connected to your nervous system needs to stay put, keeping those..."
@@ -29246,7 +29224,7 @@
         "text": "So that stays; keeping those tricky little connections intact."
       },
       "screen": {
-        "index": 1584,
+        "index": 1582,
         "start_sec": 5021.884,
         "end_sec": 5024.885,
         "text": "Intricate connections intact."
@@ -29339,7 +29317,7 @@
         "text": "You wont be gone."
       },
       "screen": {
-        "index": 1585,
+        "index": 1583,
         "start_sec": 5024.887,
         "end_sec": 5026.553,
         "text": "So you won't be gone."
@@ -29355,7 +29333,7 @@
         "text": "Well not completely."
       },
       "screen": {
-        "index": 1586,
+        "index": 1584,
         "start_sec": 5026.555,
         "end_sec": 5028.188,
         "text": "I mean, not completely."
@@ -29366,7 +29344,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1587,
+        "index": 1585,
         "start_sec": 5028.19,
         "end_sec": 5030.791,
         "text": "A sliver of you will still be in there somewhere."
@@ -29382,7 +29360,7 @@
         "text": "You'll still be in there somewhere; limited consciousness of course;"
       },
       "screen": {
-        "index": 1588,
+        "index": 1586,
         "start_sec": 5030.793,
         "end_sec": 5032.326,
         "text": "Limited consciousness."
@@ -29398,7 +29376,7 @@
         "text": "you'll still be able to see and hear but your existence will be as a passenger..."
       },
       "screen": {
-        "index": 1589,
+        "index": 1587,
         "start_sec": 5036.564,
         "end_sec": 5040.734,
         "text": "You'll be able to see and hear..."
@@ -29409,7 +29387,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1590,
+        "index": 1588,
         "start_sec": 5040.736,
         "end_sec": 5043.203,
         "text": "What your body is doing, but your..."
@@ -29420,7 +29398,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1591,
+        "index": 1589,
         "start_sec": 5043.205,
         "end_sec": 5046.64,
         "text": "Existence will be as a passenger."
@@ -29436,7 +29414,7 @@
         "text": "an audience."
       },
       "screen": {
-        "index": 1592,
+        "index": 1590,
         "start_sec": 5051.012,
         "end_sec": 5052.679,
         "text": "An audience."
@@ -29452,7 +29430,7 @@
         "text": "You will live in..."
       },
       "screen": {
-        "index": 1593,
+        "index": 1591,
         "start_sec": 5052.681,
         "end_sec": 5055.883,
         "text": "You'll live in..."
@@ -29468,7 +29446,7 @@
         "text": "...The Sunken Place."
       },
       "screen": {
-        "index": 1594,
+        "index": 1592,
         "start_sec": 5052.681,
         "end_sec": 5055.883,
         "text": "The sunken place."
@@ -29479,7 +29457,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1595,
+        "index": 1593,
         "start_sec": 5055.885,
         "end_sec": 5058.419,
         "text": "Now you're in the sunken place."
@@ -29495,7 +29473,7 @@
         "text": "Yes."
       },
       "screen": {
-        "index": 1596,
+        "index": 1594,
         "start_sec": 5062.857,
         "end_sec": 5066.326,
         "text": "Yep."
@@ -29506,7 +29484,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1597,
+        "index": 1595,
         "start_sec": 5062.857,
         "end_sec": 5066.326,
         "text": "That's..."
@@ -29522,7 +29500,7 @@
         "text": "That's what she calls it."
       },
       "screen": {
-        "index": 1598,
+        "index": 1596,
         "start_sec": 5062.857,
         "end_sec": 5066.326,
         "text": "That's what she calls it."
@@ -29549,7 +29527,7 @@
         "text": "So you understand, I'll control the motor functions, the will of our body, effectively"
       },
       "screen": {
-        "index": 1599,
+        "index": 1597,
         "start_sec": 5066.328,
         "end_sec": 5070.197,
         "text": "Now, I'll control the motor function, so I'll be..."
@@ -29565,7 +29543,7 @@
         "text": "Me..."
       },
       "screen": {
-        "index": 1600,
+        "index": 1598,
         "start_sec": 5070.199,
         "end_sec": 5072.599,
         "text": "Me."
@@ -29581,7 +29559,7 @@
         "text": "You will be me."
       },
       "screen": {
-        "index": 1601,
+        "index": 1599,
         "start_sec": 5072.601,
         "end_sec": 5074.601,
         "text": "You'll be me."
@@ -29592,29 +29570,29 @@
       "score": 0.0,
       "script": null,
       "screen": {
+        "index": 1600,
+        "start_sec": 5075.67,
+        "end_sec": 5077.404,
+        "text": "Good."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 1601,
+        "start_sec": 5075.67,
+        "end_sec": 5077.404,
+        "text": "Good."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
         "index": 1602,
-        "start_sec": 5075.67,
-        "end_sec": 5077.404,
-        "text": "Good."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1603,
-        "start_sec": 5075.67,
-        "end_sec": 5077.404,
-        "text": "Good."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1604,
         "start_sec": 5077.406,
         "end_sec": 5079.44,
         "text": "You got it quick."
@@ -29625,7 +29603,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1605,
+        "index": 1603,
         "start_sec": 5079.442,
         "end_sec": 5081.775,
         "text": "Good on you."
@@ -29636,7 +29614,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1606,
+        "index": 1604,
         "start_sec": 5081.777,
         "end_sec": 5083.844,
         "text": "Why us?"
@@ -29647,7 +29625,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1607,
+        "index": 1605,
         "start_sec": 5081.777,
         "end_sec": 5083.844,
         "text": "Huh?"
@@ -29718,7 +29696,7 @@
         "text": "Why black people?"
       },
       "screen": {
-        "index": 1608,
+        "index": 1606,
         "start_sec": 5085.914,
         "end_sec": 5087.848,
         "text": "Why black people?"
@@ -29729,7 +29707,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1609,
+        "index": 1607,
         "start_sec": 5091.02,
         "end_sec": 5093.02,
         "text": "Who knows?"
@@ -29740,7 +29718,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1610,
+        "index": 1608,
         "start_sec": 5093.022,
         "end_sec": 5094.755,
         "text": "People want to change."
@@ -29751,7 +29729,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1611,
+        "index": 1609,
         "start_sec": 5094.757,
         "end_sec": 5096.757,
         "text": "Some people want to be stronger..."
@@ -29762,7 +29740,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1612,
+        "index": 1610,
         "start_sec": 5096.759,
         "end_sec": 5099.126,
         "text": "Faster..."
@@ -29773,7 +29751,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1613,
+        "index": 1611,
         "start_sec": 5099.128,
         "end_sec": 5101.929,
         "text": "Cooler."
@@ -29822,7 +29800,7 @@
         "text": "You're in fashion, baby!"
       },
       "screen": {
-        "index": 1614,
+        "index": 1612,
         "start_sec": 5099.128,
         "end_sec": 5101.929,
         "text": "Black is in fashion."
@@ -29833,7 +29811,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1615,
+        "index": 1613,
         "start_sec": 5101.931,
         "end_sec": 5104.131,
         "text": "But don't..."
@@ -29844,7 +29822,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1616,
+        "index": 1614,
         "start_sec": 5101.931,
         "end_sec": 5104.131,
         "text": "please don't lump me in with that."
@@ -29855,7 +29833,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1617,
+        "index": 1615,
         "start_sec": 5104.133,
         "end_sec": 5106.934,
         "text": "You know, I could give a shit what-what color you are."
@@ -29866,7 +29844,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1618,
+        "index": 1616,
         "start_sec": 5106.936,
         "end_sec": 5110.37,
         "text": "No."
@@ -29877,7 +29855,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1619,
+        "index": 1617,
         "start_sec": 5106.936,
         "end_sec": 5110.37,
         "text": "What I want is..."
@@ -29888,7 +29866,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1620,
+        "index": 1618,
         "start_sec": 5110.372,
         "end_sec": 5112.172,
         "text": "Deeper."
@@ -29899,7 +29877,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1621,
+        "index": 1619,
         "start_sec": 5113.241,
         "end_sec": 5114.942,
         "text": "I want..."
@@ -29959,7 +29937,7 @@
         "text": "What I want is so much deeper: Your eye, man."
       },
       "screen": {
-        "index": 1622,
+        "index": 1620,
         "start_sec": 5114.944,
         "end_sec": 5116.944,
         "text": "Your eye, man."
@@ -29975,7 +29953,7 @@
         "text": "I want those things you see through."
       },
       "screen": {
-        "index": 1623,
+        "index": 1621,
         "start_sec": 5118.546,
         "end_sec": 5121.849,
         "text": "I want those things you see through."
@@ -29991,7 +29969,7 @@
         "text": "That's crazy."
       },
       "screen": {
-        "index": 1624,
+        "index": 1622,
         "start_sec": 5123.318,
         "end_sec": 5125.319,
         "text": "This is crazy."
@@ -30002,7 +29980,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1625,
+        "index": 1623,
         "start_sec": 5127.589,
         "end_sec": 5129.656,
         "text": "Okay, I'm done."
@@ -30062,7 +30040,7 @@
         "text": "No, No--"
       },
       "screen": {
-        "index": 1626,
+        "index": 1624,
         "start_sec": 5165.593,
         "end_sec": 5167.995,
         "text": "No, no, no, no, no, no, no."
@@ -30155,7 +30133,7 @@
         "text": "Jeremy...?"
       },
       "screen": {
-        "index": 1627,
+        "index": 1625,
         "start_sec": 5341.836,
         "end_sec": 5343.87,
         "text": "Dean: Jeremy?"
@@ -30166,7 +30144,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1628,
+        "index": 1626,
         "start_sec": 5483.845,
         "end_sec": 5486.98,
         "text": "Jeremy: You fuck!"
@@ -30177,7 +30155,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1629,
+        "index": 1627,
         "start_sec": 5483.845,
         "end_sec": 5486.98,
         "text": "You fuck!"
@@ -30188,7 +30166,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1630,
+        "index": 1628,
         "start_sec": 5493.354,
         "end_sec": 5495.322,
         "text": "Jeremy: You..."
@@ -30199,7 +30177,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1631,
+        "index": 1629,
         "start_sec": 5497.259,
         "end_sec": 5499.493,
         "text": "Jeremy: Come on!"
@@ -30210,7 +30188,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1632,
+        "index": 1630,
         "start_sec": 5497.259,
         "end_sec": 5499.493,
         "text": "Come on!"
@@ -30221,7 +30199,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1633,
+        "index": 1631,
         "start_sec": 5502.531,
         "end_sec": 5510.604,
         "text": "Jeremy: One Mississippi, two Mississippi, three Mississippi, four Mississippi..."
@@ -30232,7 +30210,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1634,
+        "index": 1632,
         "start_sec": 5599.86,
         "end_sec": 5601.361,
         "text": "Woman: 911."
@@ -30243,7 +30221,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1635,
+        "index": 1633,
         "start_sec": 5599.86,
         "end_sec": 5601.361,
         "text": "What's your emergency?"
@@ -30254,7 +30232,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1636,
+        "index": 1634,
         "start_sec": 5601.363,
         "end_sec": 5602.929,
         "text": "I'm at the armitage house."
@@ -30265,7 +30243,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1637,
+        "index": 1635,
         "start_sec": 5602.931,
         "end_sec": 5604.431,
         "text": "My name is Chris."
@@ -30276,7 +30254,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1638,
+        "index": 1636,
         "start_sec": 5604.433,
         "end_sec": 5606.266,
         "text": "I'm sorry, sir, can you repeat that?"
@@ -30287,7 +30265,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1639,
+        "index": 1637,
         "start_sec": 5606.268,
         "end_sec": 5608.368,
         "text": "I'm at..."
@@ -30347,7 +30325,7 @@
         "text": "911 emergency, I'm at the home of Dean and Missy Armitage--"
       },
       "screen": {
-        "index": 1640,
+        "index": 1638,
         "start_sec": 5606.268,
         "end_sec": 5608.368,
         "text": "I'm at the armitage..."
@@ -30407,7 +30385,7 @@
         "text": "no..."
       },
       "screen": {
-        "index": 1641,
+        "index": 1639,
         "start_sec": 5622.55,
         "end_sec": 5625.452,
         "text": "no, no, don't do it, don't do it, don't do it."
@@ -30423,7 +30401,7 @@
         "text": "Don't do it..."
       },
       "screen": {
-        "index": 1642,
+        "index": 1640,
         "start_sec": 5625.454,
         "end_sec": 5627.287,
         "text": "Don't do it."
@@ -30450,7 +30428,7 @@
         "text": "Just go!"
       },
       "screen": {
-        "index": 1643,
+        "index": 1641,
         "start_sec": 5625.454,
         "end_sec": 5627.287,
         "text": "Just fuckin' go."
@@ -30554,7 +30532,7 @@
         "text": "Grandma!!!!"
       },
       "screen": {
-        "index": 1644,
+        "index": 1642,
         "start_sec": 5649.777,
         "end_sec": 5651.878,
         "text": "Grandma."
@@ -30565,7 +30543,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1645,
+        "index": 1643,
         "start_sec": 5666.827,
         "end_sec": 5670.33,
         "text": "You ruined my house!"
@@ -30592,7 +30570,7 @@
         "text": "Get him!!!"
       },
       "screen": {
-        "index": 1646,
+        "index": 1644,
         "start_sec": 5713.541,
         "end_sec": 5715.642,
         "text": "Get him, grandpa."
@@ -30608,7 +30586,7 @@
         "text": "Damn you to Hell!!!"
       },
       "screen": {
-        "index": 1647,
+        "index": 1645,
         "start_sec": 5733.261,
         "end_sec": 5734.594,
         "text": "Damn you!"
@@ -30619,7 +30597,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1648,
+        "index": 1646,
         "start_sec": 5753.748,
         "end_sec": 5756.082,
         "text": "Let me do it."
@@ -30844,7 +30822,7 @@
         "text": "You gotta help me out, Chris."
       },
       "screen": {
-        "index": 1649,
+        "index": 1647,
         "start_sec": 5826.02,
         "end_sec": 5828.421,
         "text": "Chris..."
@@ -30855,7 +30833,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1650,
+        "index": 1648,
         "start_sec": 5828.423,
         "end_sec": 5830.39,
         "text": "I'm so sorry."
@@ -30937,7 +30915,7 @@
         "text": "Let's start at the beginning; walk me through it again."
       },
       "screen": {
-        "index": 1651,
+        "index": 1649,
         "start_sec": 5831.458,
         "end_sec": 5833.259,
         "text": "It's me."
@@ -30948,7 +30926,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1652,
+        "index": 1650,
         "start_sec": 5834.461,
         "end_sec": 5836.996,
         "text": "I-I love you."
@@ -30959,7 +30937,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1653,
+        "index": 1651,
         "start_sec": 5836.998,
         "end_sec": 5838.598,
         "text": "I love you."
@@ -30970,7 +30948,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1654,
+        "index": 1652,
         "start_sec": 5839.667,
         "end_sec": 5841.668,
         "text": "I love you."
@@ -30981,29 +30959,29 @@
       "score": 0.0,
       "script": null,
       "screen": {
+        "index": 1653,
+        "start_sec": 5889.316,
+        "end_sec": 5892.051,
+        "text": "Help."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
+        "index": 1654,
+        "start_sec": 5889.316,
+        "end_sec": 5892.051,
+        "text": "Help."
+      }
+    },
+    {
+      "status": "IMPROVISED",
+      "score": 0.0,
+      "script": null,
+      "screen": {
         "index": 1655,
-        "start_sec": 5889.316,
-        "end_sec": 5892.051,
-        "text": "Help."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1656,
-        "start_sec": 5889.316,
-        "end_sec": 5892.051,
-        "text": "Help."
-      }
-    },
-    {
-      "status": "IMPROVISED",
-      "score": 0.0,
-      "script": null,
-      "screen": {
-        "index": 1657,
         "start_sec": 5893.321,
         "end_sec": 5894.754,
         "text": "Help."
@@ -31014,7 +30992,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1658,
+        "index": 1656,
         "start_sec": 5894.756,
         "end_sec": 5897.257,
         "text": "Help me."
@@ -31025,7 +31003,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1659,
+        "index": 1657,
         "start_sec": 5902.263,
         "end_sec": 5903.997,
         "text": "Oh, shit!"
@@ -31036,7 +31014,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1660,
+        "index": 1658,
         "start_sec": 5908.603,
         "end_sec": 5909.836,
         "text": "Chris?"
@@ -31047,7 +31025,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1661,
+        "index": 1659,
         "start_sec": 5946.14,
         "end_sec": 5949.509,
         "text": "I mean, I told you not to go in that house."
@@ -31058,7 +31036,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1662,
+        "index": 1660,
         "start_sec": 5953.881,
         "end_sec": 5955.982,
         "text": "I mean..."
@@ -31069,7 +31047,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1663,
+        "index": 1661,
         "start_sec": 5961.221,
         "end_sec": 5963.656,
         "text": "How'd you find me?"
@@ -31080,7 +31058,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1664,
+        "index": 1662,
         "start_sec": 5968.329,
         "end_sec": 5971.998,
         "text": "I'm ts motherfuckin' a."
@@ -31091,7 +31069,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1665,
+        "index": 1663,
         "start_sec": 5973.0,
         "end_sec": 5975.001,
         "text": "We handle shit."
@@ -31102,7 +31080,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1666,
+        "index": 1664,
         "start_sec": 5975.003,
         "end_sec": 5977.003,
         "text": "That's what we do."
@@ -31113,7 +31091,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1667,
+        "index": 1665,
         "start_sec": 5979.44,
         "end_sec": 5981.507,
         "text": "Consider this situation..."
@@ -31124,7 +31102,7 @@
       "score": 0.0,
       "script": null,
       "screen": {
-        "index": 1668,
+        "index": 1666,
         "start_sec": 5981.509,
         "end_sec": 5983.776,
         "text": "Fuckin' handled."
