@@ -79,6 +79,7 @@ def fetch_imsdb_script(url: str, output_path: str = "data/script.txt") -> str:
     check_draft_header(text)
     return text
 
+
 def subtitle_sort_key(item: dict) -> tuple[int, int]:
     """Prioritize official WEB-DL, then BluRay/WEBRip, then download count."""
     attrs = item.get("attributes", {})
@@ -94,9 +95,46 @@ def subtitle_sort_key(item: dict) -> tuple[int, int]:
 
     return (tier, downloads)
 
+
+def lookup_tmdb_id(title: str, year: int | None = None) -> int | None:
+    """Resolve a movie title (+ optional year) to a TMDB ID."""
+    api_key = os.getenv("TMDB_API_KEY", "").strip()
+    if not api_key:
+        return None
+
+    params: dict[str, object] = {
+        "api_key": api_key,
+        "query": title,
+        "include_adult": "false",
+    }
+    if year:
+        params["year"] = year
+
+    try:
+        resp = httpx.get(
+            "https://api.themoviedb.org/3/search/movie",
+            params=params,
+            timeout=10.0,
+        )
+        resp.raise_for_status()
+        results = resp.json().get("results", [])
+        if not results:
+            return None
+
+        top = results[0]
+        tmdb_id = top.get("id")
+        rel_year = (top.get("release_date") or "")[:4] or "????"
+        print(f"[TMDB] Matched '{top.get('title')}' ({rel_year}) -> tmdb_id={tmdb_id}")
+        return tmdb_id
+    except httpx.HTTPError as exc:
+        print(f"[!] TMDB lookup failed ({exc}); falling back to title search.")
+        return None
+
+
 def fetch_opensubtitles_srt(
     title: str,
     year: int | None = None,
+    tmdb_id: int | None = None,
     output_path: str = "data/movie.srt",
 ) -> None:
     api_key = os.getenv("OPENSUBTITLES_API_KEY", "").strip()
@@ -111,17 +149,23 @@ def fetch_opensubtitles_srt(
         "Content-Type": "application/json",
     }
 
-    params = {
-        "query": title,
+    resolved_tmdb_id = tmdb_id or lookup_tmdb_id(title, year=year)
+
+    params: dict[str, object] = {
         "languages": "en",
         "hearing_impaired": "exclude",
         "order_by": "download_count",
         "order_direction": "desc",
     }
-    if year:
-        params["year"] = year
+    if resolved_tmdb_id:
+        params["tmdb_id"] = resolved_tmdb_id
+        print(f"\nSearching OpenSubtitles for tmdb_id={resolved_tmdb_id}...")
+    else:
+        params["query"] = title
+        if year:
+            params["year"] = year
+        print(f"\nSearching OpenSubtitles for: '{title}'" + (f" ({year})" if year else "") + "...")
 
-    print(f"\nSearching OpenSubtitles for: '{title}'" + (f" ({year})" if year else "") + "...")
     with httpx.Client(headers=headers, timeout=20.0, follow_redirects=True) as client:
         search_resp = client.get(f"{OS_API_BASE}/subtitles", params=params)
         search_resp.raise_for_status()
@@ -148,7 +192,7 @@ def fetch_opensubtitles_srt(
         choice = input("\nSelect subtitle [1-5] (Enter for 1, 'q' to skip): ").strip().lower()
         if choice == "q":
             print("Skipped subtitle download.")
-            return
+            sys.exit(2)
 
         idx = int(choice) - 1 if choice.isdigit() and 1 <= int(choice) <= len(candidates) else 0
         file_id = candidates[idx]["attributes"]["files"][0]["file_id"]
@@ -171,7 +215,8 @@ def fetch_opensubtitles_srt(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Fetch IMSDb script and OpenSubtitles SRT.")
     parser.add_argument("url", nargs="?", help="IMSDb script URL")
-    parser.add_argument("--year", type=int, default=None, help="Release year to filter OpenSubtitles")
+    parser.add_argument("--year", type=int, default=None, help="Release year to filter TMDB/OpenSubtitles")
+    parser.add_argument("--tmdb-id", type=int, default=None, help="Optional TMDB movie ID override")
     args = parser.parse_args()
 
     url = args.url or input("Paste IMSDb script URL: ").strip()
@@ -181,7 +226,7 @@ def main() -> None:
 
     fetch_imsdb_script(url)
     title = guess_title_from_url(url)
-    fetch_opensubtitles_srt(title, year=args.year)
+    fetch_opensubtitles_srt(title, year=args.year, tmdb_id=args.tmdb_id)
 
 
 if __name__ == "__main__":
